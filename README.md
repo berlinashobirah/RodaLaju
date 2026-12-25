@@ -4,8 +4,6 @@
 
 Aplikasi rental mobil berbasis Android (Kotlin) untuk Tugas Akhir/UAS Pemrograman Mobile. Customer dapat melihat armada, memesan, membayar, dan memantau pesanan. Admin mengelola mobil, pesanan, pengguna, driver, serah terima, pengembalian, denda, dan laporan. Data tersimpan di Firebase (Authentication dan Cloud Firestore, paket Spark/gratis).
 
-> Nama usaha, kontak, dan data pada aplikasi ini fiktif untuk keperluan tugas.
-
 ## Fitur
 
 **Customer**
@@ -66,7 +64,7 @@ git clone https://github.com/berlinashobirah/RodaLaju.git
 Buka foldernya di Android Studio (**File > Open**), lalu tunggu Gradle sync selesai. Gradle 8.7 diunduh otomatis lewat `gradle-wrapper.properties`.
 
 ### 3. Hubungkan ke Firebase
-File `app/google-services.json` sudah ada di repo. Jika file itu tidak ada atau kamu ingin memakai project Firebase sendiri:
+File `app/google-services.json` sudah ada di repo. Jika file itu tidak ada atau anda ingin memakai project Firebase sendiri:
 
 1. Buat project di [Firebase Console](https://console.firebase.google.com) dan tambahkan app Android dengan package `com.rodalaju.rental`.
 2. Unduh `google-services.json` dan taruh di folder `app/` (sejajar `app/build.gradle.kts`). Tanpa file ini Gradle sync gagal.
@@ -86,8 +84,6 @@ Data 30 mobil beserta foto ada di `firebase/cars-seed.json` dan `firebase/car-ph
    node import-cars.js
    ```
 
-> **Penting:** `serviceAccountKey.json` adalah kunci admin Firebase. File ini **tidak disertakan di repo** (sudah ada di `.gitignore`) dan tidak boleh dibagikan.
-
 ### 5. Buat akun
 1. Jalankan aplikasi, lalu daftar akun baru lewat layar **Daftar** (login memakai email, bukan nomor HP).
 2. **Akun admin:** buka Firestore Console, pilih koleksi `users`, dokumen akun tersebut, ubah field `role` menjadi `admin`, lalu login ulang. Tab admin hanya dapat dipakai akun ber-role `admin`.
@@ -101,8 +97,6 @@ Skrip di folder `firebase/` (jalankan dengan `node <nama-file>`; baca komentar d
 | `import-cars.js` | Mengimpor 30 mobil dan fotonya ke Firestore |
 | `seed-bookings.js` | Membuat pesanan contoh (opsi `--reset` untuk mengosongkan dulu) |
 | `seed-driver-assign.js` | Membuat 5 pesanan "Dengan Sopir" yang menunggu penugasan driver (`--dry` untuk simulasi, `--clean` untuk menghapus) |
-| `update-phones.js` | Menyeragamkan nomor telepon di Firestore untuk demo (`--dry` untuk simulasi) |
-| `delete-odometer-bookings.js` | Membersihkan data lama berisi foto odometer |
 
 ## Alur Navigasi
 
@@ -176,6 +170,12 @@ Layout dikelompokkan di `app/src/main/res/layouts/<fitur>/layout/` (diatur lewat
 
 Font Plus Jakarta Sans (opsional): taruh file TTF di `res/font/`, lalu ganti `android:fontFamily` di `themes.xml`.
 
-## Dokumentasi Lain
+## Tim Pengembang
 
-- **Manual Book:** panduan penggunaan aplikasi (dikumpulkan terpisah dalam format PDF).
+Tugas Akhir (UAS) Pemrograman Mobile.
+
+| No | Nama | NIM |
+| --- | --- | --- |
+| 1 | Hafizh Zidan Handrian | 1224002 |
+| 2 | Berlina Shobirah | 1224008 |
+| 3 | Mochamad Aldi Ardiansyah | 1224020 |
