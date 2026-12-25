@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_admin_dashboard">Beranda</string>
+    <string name="nav_admin_cars">Mobil</string>
+    <string name="nav_admin_orders">Pesanan</string>
+    <string name="nav_admin_drivers">Driver</string>
+    <string name="nav_admin_users">Pengguna</string>
+    <string name="nav_admin_reports">Laporan</string>
+</resources>

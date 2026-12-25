@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Satu langkah pada Panduan Pembayaran Singkat -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingTop="12dp">
+
+    <TextView
+        android:id="@+id/tvStepNumber"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="1dp"
+        android:background="@drawable/bg_circle_icon"
+        android:backgroundTint="@color/primary_fixed"
+        android:gravity="center"
+        android:textAppearance="@style/TextAppearance.RodaLaju.LabelSm"
+        android:textColor="@color/on_primary_fixed" />
+
+    <TextView
+        android:id="@+id/tvStepText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:textAppearance="@style/TextAppearance.RodaLaju.BodySm"
+        android:textColor="@color/on_surface" />
+</LinearLayout>

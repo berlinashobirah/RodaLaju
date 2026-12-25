@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Layar Pembayaran dalam mode pelunasan denda -->
+    <string name="pen_title">Bayar Denda</string>
+    <string name="pen_banner_label">Denda Belum Lunas</string>
+    <string name="pen_banner_sub">Pemesanan baru dikunci sementara sampai denda lunas.</string>
+    <string name="pen_cost_title">Rincian Denda</string>
+    <string name="pen_cost_fallback">Denda &amp; biaya tambahan pengembalian</string>
+    <string name="pen_total_label">Total Denda</string>
+    <string name="pen_status_unpaid">Belum Dibayar</string>
+    <string name="pen_step_3">Unggah bukti di formulir bawah ini. Admin akan memeriksanya, lalu pemesanan Anda dibuka kembali.</string>
+    <string name="pen_submit">Kirim Bukti Pelunasan Denda</string>
+    <string name="pen_sent_title">Bukti Terkirim</string>
+    <string name="pen_sent_msg">Admin akan memeriksa bukti pelunasan denda Anda. Pemesanan baru terbuka kembali setelah denda terverifikasi.</string>
+    <string name="pen_sent_ok">Mengerti</string>
+    <string name="pen_not_due">Pesanan ini tidak memiliki denda yang perlu dibayar.</string>
+
+    <!-- Daftar Pesanan & Detail Pesanan -->
+    <string name="orders_pay_penalty">Bayar Denda</string>
+    <string name="orders_pay_penalty_unpaid">Denda Belum Lunas</string>
+    <string name="orders_pay_penalty_waiting">Denda Menunggu Verifikasi</string>
+    <string name="od_penalty_btn">Bayar Denda %1$s</string>
+    <string name="od_penalty_waiting">Menunggu Verifikasi Denda</string>
+    <string name="od_late_penalty_amount">Ada denda %1$s yang belum lunas. Pemesanan baru dikunci sementara sampai denda dibayar.</string>
+    <string name="od_late_penalty_waiting">Bukti pelunasan denda %1$s sudah terkirim dan sedang diperiksa admin. Pemesanan baru terbuka setelah terverifikasi.</string>
+    <string name="od_late_penalty_rejected">Bukti pelunasan denda %1$s ditolak admin. Kirim ulang bukti pembayaran yang benar.</string>
+
+    <!-- Dialog saat mencoba memesan padahal terkunci -->
+    <string name="pen_block_title">Pemesanan Dikunci Sementara</string>
+    <string name="pen_block_msg">Pesanan %1$s masih memiliki denda %2$s yang belum lunas. Lunasi denda terlebih dahulu agar bisa memesan lagi.</string>
+    <string name="pen_block_msg_waiting">Bukti pelunasan denda %1$s untuk pesanan %2$s sedang diperiksa admin. Pemesanan terbuka setelah denda terverifikasi.</string>
+    <string name="pen_block_pay">Bayar Denda</string>
+    <string name="pen_block_view">Lihat Pesanan</string>
+    <string name="pen_block_close">Tutup</string>
+
+    <!-- Admin -->
+    <string name="ad_chip_verify_penalty">Bukti Denda Diunggah</string>
+    <string name="ad_btn_verify_penalty">Verifikasi Denda</string>
+    <string name="ad_info_penalty_proof">Bukti pelunasan denda %1$s terlampir</string>
+    <string name="ad_confirm_verify_penalty_title">Verifikasi Pelunasan Denda?</string>
+    <string name="ad_confirm_verify_penalty_msg">Pesanan %1$s (%2$s) menjadi selesai dan pemblokiran pemesanan penyewa dibuka.</string>
+    <string name="ad_confirm_reject_penalty_title">Tolak Bukti Denda?</string>
+    <string name="ad_confirm_reject_penalty_msg">Penyewa tetap terkunci dan dapat mengirim ulang bukti pelunasan denda.</string>
+    <string name="ad_done_verify_penalty">Denda lunas, pemesanan penyewa dibuka.</string>
+    <string name="ad_done_reject_penalty">Bukti denda ditolak.</string>
+</resources>

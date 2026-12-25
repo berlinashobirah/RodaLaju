@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="upload_title">Document Upload</string>
+    <string name="step_register">Registrasi</string>
+    <string name="step_document">Dokumen</string>
+    <string name="step_done">Selesai</string>
+    <string name="upload_privacy_title">Keamanan Privasi Terjamin</string>
+    <string name="upload_privacy_desc">Data Anda dienkripsi 256-bit dan hanya digunakan untuk keperluan verifikasi keamanan berkendara.</string>
+    <string name="upload_ktp_title">Foto KTP Asli</string>
+    <string name="upload_ktp_desc">Pastikan NIK, nama lengkap, dan pasfoto terbaca jelas tanpa pantulan kilau cahaya.</string>
+    <string name="upload_required">Wajib</string>
+    <string name="upload_sim_title">Foto SIM A</string>
+    <string name="upload_sim_desc">Diperlukan khusus untuk pemesanan lepas kunci tanpa pendamping supir.</string>
+    <string name="upload_optional">Opsional</string>
+    <string name="upload_empty">Belum ada foto</string>
+    <string name="upload_tag_ktp">e-KTP</string>
+    <string name="upload_tag_sim">SIM A</string>
+    <string name="upload_camera">Ambil Foto</string>
+    <string name="upload_gallery">Dari Galeri</string>
+    <string name="upload_pick_file">Pilih File</string>
+    <string name="upload_ktp_success">KTP berhasil diunggah (%1$s)</string>
+    <string name="upload_sim_success">SIM A berhasil diunggah (%1$s)</string>
+    <string name="upload_no_sim_title">Tidak punya SIM A?</string>
+    <string name="upload_no_sim_desc">Tenang, Anda tetap bisa menyewa armada RodaLaju dengan opsi Pengemudi Ramah kami.</string>
+    <string name="upload_trust_1">Privasi Terjaga</string>
+    <string name="upload_trust_2">Verifikasi &lt; 5 Mnt</string>
+    <string name="upload_trust_3">Bantuan 24 Jam</string>
+    <string name="upload_save">Simpan &amp; Lanjutkan</string>
+    <string name="upload_skip">Lewati Verifikasi</string>
+    <string name="upload_error_size">Ukuran berkas maksimal 5 MB</string>
+    <string name="upload_error_read">Berkas tidak dapat dibaca</string>
+    <string name="upload_saved">Dokumen tersimpan. Verifikasi sedang diproses.</string>
+</resources>

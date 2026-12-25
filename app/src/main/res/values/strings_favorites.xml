@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fav_title">Armada Favorit Saya</string>
+    <string name="fav_count_pill">%1$d Unit</string>
+    <string name="fav_subtitle">%1$d unit mobil tersimpan dalam daftar impian Anda</string>
+    <string name="fav_chip_all">Semua (%1$d)</string>
+
+    <string name="fav_sort_cheapest">Termurah</string>
+    <string name="fav_sort_priciest">Termahal</string>
+    <string name="fav_sort_rating">Rating Tertinggi</string>
+
+    <string name="fav_per_day">/hari</string>
+    <string name="fav_seats">%1$d Kursi</string>
+    <string name="fav_rent">Sewa</string>
+    <string name="fav_detail">Detail</string>
+    <string name="fav_remove_cd">Hapus dari favorit</string>
+
+    <string name="fav_removed">Mobil dihapus dari favorit</string>
+    <string name="fav_undo">Urungkan</string>
+
+    <string name="fav_banner_title">Ingin Model Mobil Lain?</string>
+    <string name="fav_banner_text">Jelajahi %1$d armada siap jalan kami di menu Katalog Mobil untuk perjalanan impian Anda berikutnya.</string>
+    <string name="fav_banner_cta">Lihat Semua Mobil</string>
+
+    <string name="fav_empty_title">Belum ada mobil favorit</string>
+    <string name="fav_empty_text">Ketuk ikon hati pada mobil untuk menyimpannya di sini.</string>
+</resources>

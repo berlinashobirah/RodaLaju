@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kelola Mobil (admin) -->
+    <string name="ac_title">Kelola Mobil</string>
+    <string name="ac_badge">Admin Ops</string>
+    <string name="ac_subtitle">RodaLaju Armada</string>
+    <string name="ac_search_hint">Cari plat nomor, model, merek...</string>
+    <string name="ac_sort_cd">Urutkan</string>
+    <string name="ac_sort_name">Nama (A\u2013Z)</string>
+    <string name="ac_sort_price">Harga termurah</string>
+    <string name="ac_sort_year">Tahun terbaru</string>
+    <string name="ac_sort_category">Kategori</string>
+    <string name="ac_chip_all">Semua (%1$d)</string>
+    <string name="ac_chip_avail">Tersedia (%1$d)</string>
+    <string name="ac_chip_rented">Disewa (%1$d)</string>
+    <string name="ac_chip_service">Servis (%1$d)</string>
+    <string name="ac_chip_inactive">Nonaktif (%1$d)</string>
+    <string name="ac_st_avail">Tersedia di Pool</string>
+    <string name="ac_st_rented">Sedang Disewa</string>
+    <string name="ac_st_service">Servis</string>
+    <string name="ac_st_inactive">Nonaktif</string>
+    <string name="ac_rate_label">Tarif Sewa</string>
+    <string name="ac_per_day">/hari</string>
+    <string name="ac_rent_dates">Sewa: %1$s \u2013 %2$s (%3$d hari)</string>
+    <string name="ac_rent_active">Aktif</string>
+    <string name="ac_specs">%1$s \u2022 %2$d kursi \u2022 %3$s</string>
+    <string name="ac_edit">Edit Detail</string>
+    <string name="ac_status">Ubah Status</string>
+    <string name="ac_set_active">Tandai Tersedia</string>
+    <string name="ac_set_service">Masuk Servis</string>
+    <string name="ac_set_inactive">Nonaktifkan (sembunyikan dari penyewa)</string>
+    <string name="ac_confirm_rented">Mobil ini sedang disewa. Tetap ubah statusnya?</string>
+    <string name="ac_yes">Ya, ubah</string>
+    <string name="ac_cancel">Batal</string>
+    <string name="ac_add">Tambah Mobil Baru</string>
+    <string name="ac_empty">Tidak ada mobil yang cocok.</string>
+    <string name="ac_load_failed">Daftar mobil belum termuat. Periksa koneksi lalu coba lagi.</string>
+    <string name="ac_retry">Coba lagi</string>
+    <string name="ac_status_saved">Status mobil diperbarui.</string>
+    <string name="ac_saved">Data mobil disimpan.</string>
+    <string name="ac_rentals_failed">Status \"Disewa\" belum bisa dimuat.</string>
+    <string name="ac_save_timeout">Koneksi lambat, data belum tersimpan. Coba lagi.</string>
+
+    <!-- Form tambah / edit -->
+    <string name="acf_title_new">Registrasi Mobil Baru</string>
+    <string name="acf_title_edit">Edit Detail Mobil</string>
+    <string name="acf_photo">Foto Mobil</string>
+    <string name="acf_photo_hint">Pilih dari foto di aplikasi (res/drawable, nama diawali car_).</string>
+    <string name="acf_name">Merek &amp; Model</string>
+    <string name="acf_name_hint">Toyota Innova Zenix</string>
+    <string name="acf_variant">Varian</string>
+    <string name="acf_variant_hint">Q</string>
+    <string name="acf_plate">Nomor Plat Polisi</string>
+    <string name="acf_plate_hint">B 1234 ABC</string>
+    <string name="acf_color">Warna</string>
+    <string name="acf_color_hint">Hitam Metalik</string>
+    <string name="acf_year">Tahun Pembuatan</string>
+    <string name="acf_seats">Kapasitas Kursi</string>
+    <string name="acf_category">Kategori</string>
+    <string name="acf_transmission">Transmisi</string>
+    <string name="acf_fuel">Bahan Bakar</string>
+    <string name="acf_status">Status</string>
+    <string name="acf_price">Tarif Sewa (Rp/hari)</string>
+    <string name="acf_location">Lokasi / Pool</string>
+    <string name="acf_save">Simpan Data Unit</string>
+    <string name="acf_err_name">Isi merek &amp; model.</string>
+    <string name="acf_err_year">Tahun tidak valid.</string>
+    <string name="acf_err_seats">Isi jumlah kursi.</string>
+    <string name="acf_err_price">Isi tarif sewa.</string>
+</resources>

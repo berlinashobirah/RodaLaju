@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="orders_brand_tagline">Sewa Mobil Cepat &amp; Aman</string>
+    <string name="orders_tab_active">Pesanan Aktif</string>
+    <string name="orders_tab_history">Riwayat Selesai</string>
+
+    <string name="orders_chip_all">Semua</string>
+    <string name="orders_chip_unpaid">Belum Dibayar</string>
+    <string name="orders_chip_ongoing">Sedang Berjalan</string>
+    <string name="orders_chip_verifying">Menunggu Verifikasi</string>
+    <string name="orders_chip_confirmed">Dikonfirmasi</string>
+
+    <string name="orders_status_waiting_payment">Menunggu Pembayaran</string>
+    <string name="orders_status_waiting_verification">Menunggu Verifikasi</string>
+    <string name="orders_status_confirmed">Dikonfirmasi</string>
+    <string name="orders_status_ongoing">Sedang Berjalan</string>
+    <string name="orders_status_penalty_due">Menunggu Pelunasan Denda</string>
+    <string name="orders_status_completed">Selesai</string>
+    <string name="orders_status_cancelled">Dibatalkan</string>
+    <string name="orders_status_rejected">Ditolak</string>
+    <string name="orders_status_expired">Kedaluwarsa</string>
+
+    <string name="orders_pay_paid">Lunas</string>
+    <string name="orders_pay_cash">Bayar Tunai</string>
+    <string name="orders_pay_waiting">Menunggu Verifikasi</string>
+    <string name="orders_pay_unpaid">Belum Dibayar</string>
+
+    <string name="orders_booking_no">No. Booking:</string>
+    <string name="orders_duration_label">Durasi Sewa</string>
+    <string name="orders_duration_days">%1$d Hari Penuh</string>
+    <string name="orders_period">%1$s (%3$s) — %2$s (%4$s WIB)</string>
+    <string name="orders_period_short">%1$s — %2$s</string>
+    <string name="orders_driver_label">Mitra Driver</string>
+    <string name="orders_driver_verified">Terverifikasi</string>
+    <string name="orders_total_label">Total Biaya Rental</string>
+    <string name="orders_per_days">/ %1$d hari</string>
+
+    <string name="orders_contact_driver">Hubungi Sopir</string>
+    <string name="orders_contact_cs">Hubungi CS</string>
+    <string name="orders_detail">Lihat Detail</string>
+    <string name="orders_pay_now">Lanjut Bayar</string>
+    <string name="orders_rent_again">Sewa Lagi</string>
+    <string name="orders_review">Beri Ulasan</string>
+    <string name="orders_review_soon">Fitur ulasan segera hadir.</string>
+
+    <string name="orders_history_title">Riwayat Sebelumnya</string>
+    <string name="orders_history_count">%1$d Perjalanan</string>
+
+    <string name="orders_help_title">Ada Kendala di Perjalanan?</string>
+    <string name="orders_help_desc">Bantuan darurat 24/7 dan pusat resolusi rental.</string>
+    <string name="orders_help_action">Bantuan</string>
+
+    <string name="orders_empty_active">Belum ada pesanan aktif.</string>
+    <string name="orders_empty_filtered">Tidak ada pesanan dengan status ini.</string>
+    <string name="orders_empty_history">Belum ada riwayat pesanan.</string>
+    <string name="orders_empty_cta">Lihat Mobil</string>
+    <string name="orders_retry">Coba Lagi</string>
+
+    <string name="orders_copied">Nomor pemesanan disalin</string>
+    <string name="orders_car_missing">Mobil ini sudah tidak tersedia.</string>
+    <string name="orders_wa_error">WhatsApp tidak dapat dibuka.</string>
+    <string name="orders_wa_cs_text">Halo RodaLaju, saya butuh bantuan terkait pesanan %1$s.</string>
+    <string name="orders_wa_driver_text">Halo, saya penyewa dengan nomor pesanan %1$s.</string>
+
+    <string name="orders_detail_title">Detail Pesanan</string>
+    <string name="success_btn_back">Kembali</string>
+</resources>

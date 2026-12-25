@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="rv_car_tags">
+        <item>AC Dingin Menggigil</item>
+        <item>Mobil Bersih &amp; Wangi</item>
+        <item>Mesin Sangat Prima</item>
+        <item>Bensin Penuh Saat Jemput</item>
+        <item>Suspensi Empuk &amp; Nyaman</item>
+    </string-array>
+    <string-array name="rv_driver_tags">
+        <item>Sangat Tepat Waktu</item>
+        <item>Mengemudi Halus &amp; Aman</item>
+        <item>Ramah &amp; Sopan Santun</item>
+        <item>Hafal Rute &amp; Rekomendasi Kuliner</item>
+    </string-array>
+</resources>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kelola Pengguna — admin -->
+<resources>
+    <string name="au_title">Kelola Pengguna</string>
+    <string name="au_badge">Admin</string>
+    <string name="au_subtitle">RodaLaju Fleet &amp; Operation</string>
+    <string name="au_search_hint">Cari nama, email, no HP, kode pelanggan…</string>
+    <string name="au_clear_cd">Hapus pencarian</string>
+    <string name="au_more_cd">Menu pengguna</string>
+
+    <string name="au_chip_all">Semua  %1$d</string>
+    <string name="au_chip_pending">Perlu Verifikasi  %1$d</string>
+    <string name="au_chip_verified">Terverifikasi  %1$d</string>
+    <string name="au_chip_blocked">Diblokir  %1$d</string>
+
+    <!-- Antrean verifikasi -->
+    <string name="au_pending_title">Verifikasi Identitas Baru</string>
+    <string name="au_pending_badge">%1$d Menunggu</string>
+    <string name="au_mode_manual">Review Manual</string>
+    <string name="au_mode_nosim">Tanpa SIM</string>
+    <string name="au_registered">Daftar %1$s</string>
+    <string name="au_doc_ktp">e-KTP</string>
+    <string name="au_doc_sim">SIM A</string>
+    <string name="au_doc_loading">Memuat foto…</string>
+    <string name="au_doc_missing">Foto tidak ditemukan</string>
+    <string name="au_doc_failed">Gagal memuat foto</string>
+    <string name="au_doc_tap">Ketuk untuk memperbesar</string>
+    <string name="au_nosim_title">KTP terunggah • Tanpa berkas SIM A</string>
+    <string name="au_nosim_sub">Pengguna belum mengunggah SIM A, jadi hanya bisa memesan layanan Dengan Sopir.</string>
+    <string name="au_reject">Tolak Dokumen</string>
+    <string name="au_approve">Setujui Akun</string>
+    <string name="au_approve_ktp">Setujui KTP</string>
+
+    <string name="au_approve_title">Setujui %1$s?</string>
+    <string name="au_approve_msg_both">KTP dan SIM A akan ditandai valid. Berikutnya Anda memilih tanggal berakhirnya SIM.</string>
+    <string name="au_approve_msg_ktp">KTP akan ditandai valid. Pengguna tetap memakai layanan Dengan Sopir sampai SIM A diunggah.</string>
+    <string name="au_approve_do">Setujui</string>
+    <string name="au_approved">Akun %1$s disetujui</string>
+    <string name="au_reject_title">Tolak dokumen %1$s</string>
+    <string name="au_reject_do">Tolak</string>
+    <string name="au_reject_none">Pilih minimal satu dokumen</string>
+    <string name="au_rejected">Dokumen %1$s ditolak. Pengguna diminta mengunggah ulang.</string>
+    <string name="au_cancel">Batal</string>
+    <string name="au_close">Tutup</string>
+
+    <!-- Daftar pengguna -->
+    <string name="au_list_title">Daftar Pengguna</string>
+    <string name="au_list_count">%1$d pengguna</string>
+    <string name="au_tier_gold">Gold Member</string>
+    <string name="au_tier_silver">Silver Member</string>
+    <string name="au_tier_new">Penyewa Baru</string>
+    <string name="au_blocked">Diblokir</string>
+    <string name="au_trips">• %1$d× sewa</string>
+    <string name="au_stat_spent">Total Transaksi</string>
+    <string name="au_stat_docs">Status Dokumen</string>
+    <string name="au_docs_line">KTP %1$s • SIM %2$s</string>
+    <string name="au_ds_none">belum ada</string>
+    <string name="au_ds_valid">valid</string>
+    <string name="au_ds_rejected">ditolak</string>
+    <string name="au_ds_checking">diperiksa</string>
+    <string name="au_ds_expired">kedaluwarsa</string>
+    <string name="au_block_reason">Alasan blokir: %1$s</string>
+    <string name="au_block_reason_none">Tidak ada alasan tercatat.</string>
+    <string name="au_btn_detail">Detail Pengguna</string>
+    <string name="au_btn_contact">Hubungi</string>
+    <string name="au_btn_unblock">Buka Blokir</string>
+
+    <!-- Menu -->
+    <string name="au_menu_detail">Detail Pengguna</string>
+    <string name="au_menu_block">Blokir Pengguna</string>
+    <string name="au_menu_unblock">Buka Blokir</string>
+    <string name="au_menu_recheck">Tinjau Ulang Dokumen</string>
+
+    <!-- Blokir -->
+    <string name="au_block_title">Blokir %1$s?</string>
+    <string name="au_block_msg">Pengguna tidak bisa membuat pesanan baru sampai blokir dibuka. Tulis alasannya sebagai catatan admin.</string>
+    <string name="au_reason_hint">Contoh: terlambat mengembalikan mobil lebih dari 24 jam</string>
+    <string name="au_reason_short">Tulis alasan minimal 5 karakter</string>
+    <string name="au_block_do">Blokir</string>
+    <string name="au_blocked_done">%1$s diblokir</string>
+    <string name="au_unblock_title">Buka blokir %1$s?</string>
+    <string name="au_unblock_msg">Pengguna dapat membuat pesanan lagi.</string>
+    <string name="au_unblocked">Blokir %1$s dibuka</string>
+    <string name="au_recheck_title">Tinjau ulang dokumen %1$s?</string>
+    <string name="au_recheck_msg">Status verifikasi KTP dan SIM dikosongkan, lalu pengguna masuk lagi ke antrean verifikasi.</string>
+    <string name="au_recheck_do">Tinjau Ulang</string>
+    <string name="au_recheck_done">%1$s masuk antrean verifikasi</string>
+
+    <!-- Detail -->
+    <string name="au_detail_line">%1$s: %2$s</string>
+    <string name="au_l_code">Kode pelanggan</string>
+    <string name="au_l_email">Email</string>
+    <string name="au_l_phone">No. HP</string>
+    <string name="au_l_joined">Terdaftar</string>
+    <string name="au_l_ktp">KTP</string>
+    <string name="au_l_sim">SIM A</string>
+    <string name="au_l_done">Sewa selesai</string>
+    <string name="au_l_active">Sewa berjalan</string>
+    <string name="au_l_spent">Total transaksi</string>
+    <string name="au_dash">-</string>
+    <string name="au_sim_until">%1$s (s/d %2$s)</string>
+    <string name="au_no_phone">Nomor HP belum tersedia</string>
+    <string name="au_wa_fail">WhatsApp tidak ditemukan di perangkat</string>
+    <string name="au_wa_text">Halo %1$s, ini admin RodaLaju.</string>
+
+    <!-- Tambah akun manual -->
+    <string name="au_add">Tambah Akun Manual</string>
+    <string name="au_add_title">Tambah Akun Manual</string>
+    <string name="au_add_msg">Akun dibuat sebagai pelanggan. Pelanggan mengunggah KTP dan SIM sendiri setelah masuk.</string>
+    <string name="au_f_name">Nama lengkap</string>
+    <string name="au_f_email">Email</string>
+    <string name="au_f_phone">No. HP</string>
+    <string name="au_f_password">Kata sandi sementara</string>
+    <string name="au_f_password_hint">Minimal 6 karakter</string>
+    <string name="au_err_name">Nama wajib diisi</string>
+    <string name="au_err_email">Email tidak valid</string>
+    <string name="au_err_phone">No. HP harus 10–13 digit</string>
+    <string name="au_err_password">Minimal 6 karakter</string>
+    <string name="au_add_do">Buat Akun</string>
+    <string name="au_added">Akun %1$s dibuat</string>
+
+    <!-- Kosong / gagal -->
+    <string name="au_empty_title">Pengguna tidak ditemukan</string>
+    <string name="au_empty_sub">Ubah kata kunci pencarian atau filter.</string>
+    <string name="au_none_yet">Belum ada pengguna terdaftar.</string>
+    <string name="au_empty_reset">Reset filter</string>
+    <string name="au_load_failed">Gagal memuat data pengguna. Periksa koneksi lalu coba lagi.</string>
+</resources>

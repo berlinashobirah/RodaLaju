@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Menu titik tiga di Detail Mobil -->
+    <string name="detail_menu_share">Bagikan mobil</string>
+    <string name="detail_menu_favorite">Simpan ke favorit</string>
+    <string name="detail_menu_unfavorite">Hapus dari favorit</string>
+    <string name="detail_menu_reviews">Lihat semua ulasan</string>
+    <string name="detail_menu_cs">Tanya CS lewat WhatsApp</string>
+    <string name="detail_menu_cs_text">Halo RodaLaju, saya ingin bertanya tentang %1$s.</string>
+    <string name="detail_menu_cs_error">WhatsApp tidak ditemukan di perangkat ini.</string>
+
+    <!-- Detail ulasan di Profil Driver -->
+    <string name="dp_review_close">Tutup</string>
+    <string name="dp_review_tags">Pujian:</string>
+    <string name="dp_reviews_all_shown">Semua ulasan sudah ditampilkan.</string>
+</resources>

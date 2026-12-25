@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dp_title">Profil Driver</string>
+    <string name="dp_badge_assigned">Ditugaskan untuk Pesanan Anda</string>
+    <string name="dp_age">%1$d Tahun</string>
+    <string name="dp_trips">%1$d Trip Selesai</string>
+    <string name="dp_exp_label">Pengalaman</string>
+    <string name="dp_exp_value">%1$d Tahun Jam Terbang</string>
+    <string name="dp_spec_label">Spesialisasi</string>
+
+    <string name="dp_verify_title">Legalitas &amp; Keamanan Driver</string>
+    <string name="dp_verify_full">100% Terverifikasi</string>
+    <string name="dp_sim_title">SIM %1$s Terverifikasi Aktif</string>
+    <string name="dp_sim_expired">SIM %1$s • Masa berlaku habis</string>
+    <string name="dp_sim_until">s/d %1$d</string>
+    <string name="dp_sim_sub">Divalidasi admin RodaLaju • Nomor SIM disamarkan</string>
+    <string name="dp_skck_title">SKCK Bebas Catatan Kriminal</string>
+    <string name="dp_skck_sub">Dicek admin RodaLaju • Rekam jejak bersih</string>
+    <string name="dp_cert_sub">Diverifikasi admin RodaLaju</string>
+
+    <string name="dp_about_title">Profil &amp; Kemampuan Pelayanan</string>
+    <string name="dp_lang_title">Penguasaan Bahasa</string>
+    <string name="dp_route_title">Area Penguasaan Rute Utama</string>
+
+    <string name="dp_reviews_title">Ulasan Pelanggan</string>
+    <string name="dp_reviews_all">Semua Ulasan (%1$d)</string>
+    <string name="dp_reviews_empty">Belum ada ulasan.</string>
+    <string name="dp_review_sub">%1$s • %2$s</string>
+    <string name="dp_time_today">Hari ini</string>
+    <string name="dp_time_days">%1$d hari lalu</string>
+    <string name="dp_time_weeks">%1$d minggu lalu</string>
+    <string name="dp_time_months">%1$d bulan lalu</string>
+
+    <string name="dp_notice">Driver ditugaskan oleh admin RodaLaju berdasarkan ketersediaan jadwal dan kesesuaian izin armada. Anda tidak perlu memilih driver.</string>
+
+    <string name="dp_contact">Hubungi Driver via WhatsApp / Telepon</string>
+    <string name="dp_contact_locked">Kontak driver tersedia setelah pesanan dikonfirmasi.</string>
+    <string name="dp_replace">Ada kendala perjalanan? Minta Ganti Driver</string>
+
+    <string name="dp_contact_title">Hubungi %1$s</string>
+    <string name="dp_call">Telepon Suara (%1$s)</string>
+    <string name="dp_whatsapp">Kirim Pesan WhatsApp (%1$s)</string>
+    <string name="dp_wa_text">Halo %1$s, saya penyewa RodaLaju dengan nomor pesanan %2$s.</string>
+    <string name="dp_call_error">Aplikasi telepon tidak tersedia.</string>
+
+    <string name="dp_replace_title">Permintaan Pergantian Driver</string>
+    <string name="dp_replace_msg">Customer service kami akan meninjau ketersediaan driver pengganti dalam 15–30 menit. Keputusan akhir ada di admin. Ceritakan kendalanya:</string>
+    <string name="dp_replace_hint">Alasan (kompatibilitas / jadwal)</string>
+    <string name="dp_replace_send">Ajukan Driver Baru ke CS</string>
+    <string name="dp_replace_cancel">Batal</string>
+    <string name="dp_replace_done">Permintaan terkirim ke CS RodaLaju.</string>
+    <string name="dp_replace_exists">Permintaan pergantian sudah dikirim, menunggu CS.</string>
+    <string name="dp_error_missing">Profil driver belum tersedia.</string>
+</resources>

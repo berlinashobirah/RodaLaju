@@ -1,0 +1,246 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+
+    function isAdmin() {
+      return signedIn() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // Akun yang diblokir admin (users/{uid}.blocked == true) tidak boleh membuat pesanan baru.
+    // penaltyBlocked = blokir sementara karena denda belum lunas: diset admin saat pengembalian,
+    // dihapus admin saat pelunasan denda diverifikasi. Pemilik akun tidak bisa mengubahnya
+    // (tidak ada di daftar profileFieldsOnly).
+    function notBlocked() {
+      return signedIn() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.get('blocked', false) != true &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.get('penaltyBlocked', false) != true;
+    }
+
+    function bookingData(bookingId) {
+      return get(/databases/$(database)/documents/bookings/$(bookingId)).data;
+    }
+
+    // Bukti pelunasan denda: hanya untuk pesanan penalty_due, nominal harus sama dengan sisa denda.
+    function validPenaltyDoc(bookingId, docId, d) {
+      return bookingData(bookingId).status == 'penalty_due'
+          && validPaymentDoc(d)
+          && (docId != 'info' || d.amount == bookingData(bookingId).get('penaltyDue', 0));
+    }
+
+    function ownsBooking(bookingId) {
+      return signedIn() &&
+        get(/databases/$(database)/documents/bookings/$(bookingId)).data.userId == request.auth.uid;
+    }
+
+    function validPaymentDoc(d) {
+      return d.userId == request.auth.uid
+          && d.status == 'waiting_verification'
+          && (!('data' in d) || (d.data is string && d.data.size() < 900000));
+    }
+
+    // Pemilik akun hanya boleh mengubah data profil dan penanda unggah dokumen. Status verifikasi
+    // (ktpStatus, simStatus, simExpiry) hanya boleh diubah admin; pemilik hanya boleh MENGHAPUS-nya
+    // saat mengunggah ulang dokumen agar diperiksa admin lagi.
+    function profileFieldsOnly() {
+      return request.resource.data.diff(resource.data).affectedKeys()
+        .hasOnly(['name', 'phone', 'ktpUploaded', 'simUploaded', 'ktpStatus', 'simStatus', 'simExpiry']);
+    }
+    function notSelfVerified(field) {
+      return !(field in request.resource.data)
+        || request.resource.data.get(field, null) == resource.data.get(field, null);
+    }
+
+    match /users/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+      // User baru hanya boleh membuat akun berperan customer
+      allow create: if signedIn() && request.auth.uid == uid
+                    && request.resource.data.role == 'customer';
+      // User tidak boleh mengubah role-nya sendiri
+      allow update: if isAdmin()
+                    || (signedIn() && request.auth.uid == uid
+                        && request.resource.data.role == resource.data.role
+                        && profileFieldsOnly()
+                        && notSelfVerified('ktpStatus')
+                        && notSelfVerified('simStatus')
+                        && notSelfVerified('simExpiry'));
+
+      match /favorites/{carId} {
+        allow read, write: if signedIn() && request.auth.uid == uid;
+      }
+
+      // Foto e-KTP / SIM (Base64). Hanya pemilik akun (atau admin untuk baca).
+      match /documents/{docId} {
+        allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+        allow create, update: if signedIn() && request.auth.uid == uid
+                              && docId in ['ktp', 'sim']
+                              && request.resource.data.data is string
+                              && request.resource.data.data.size() < 900000;
+        allow delete: if signedIn() && request.auth.uid == uid;
+      }
+    }
+
+    match /cars/{carId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+      match /photos/{photoId} {
+        allow read: if signedIn();
+        allow write: if isAdmin();
+      }
+    }
+
+    // Tanggal terpakai per mobil. Penyewa hanya boleh menambah/mengubah/menghapus slot miliknya sendiri.
+    function ownSlot(slots, key) {
+      return !(key in slots) || slots[key].userId == request.auth.uid;
+    }
+
+    match /car_calendar/{carId} {
+      allow read: if signedIn();
+      allow create: if isAdmin()
+                    || (notBlocked()
+                        && request.resource.data.keys().hasOnly(['slots', 'last'])
+                        && request.resource.data.slots.keys().hasOnly([request.resource.data.last])
+                        && ownSlot(request.resource.data.slots, request.resource.data.last));
+      allow update: if isAdmin()
+                    || (signedIn()
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['slots', 'last'])
+                        && request.resource.data.slots.diff(resource.data.slots).affectedKeys()
+                             .hasOnly([request.resource.data.last])
+                        && ownSlot(resource.data.slots, request.resource.data.last)
+                        && ownSlot(request.resource.data.slots, request.resource.data.last));
+    }
+
+    match /bookings/{bookingId} {
+      allow create: if signedIn()
+                    && notBlocked()
+                    && request.resource.data.userId == request.auth.uid
+                    && request.resource.data.status == 'pending';
+      allow read: if signedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+      // Penyewa hanya boleh membatalkan pesanannya sendiri (belum berjalan) dan tidak boleh mengubah field lain.
+      allow update: if isAdmin()
+                    || (signedIn()
+                        && resource.data.userId == request.auth.uid
+                        && resource.data.status in ['pending', 'confirmed']
+                        && request.resource.data.status == 'cancelled'
+                        && request.resource.data.diff(resource.data).affectedKeys()
+                             .hasOnly(['status', 'cancelledAt', 'cancelledBy', 'refundEstimate']));
+      allow delete: if isAdmin();
+
+      // Pembayaran: payment/info (ringan) + payment/proof (foto Base64).
+      // Pemilik pesanan boleh kirim / kirim ulang selama status masih menunggu atau ditolak;
+      // admin yang mengubah status menjadi verified / rejected.
+      match /payment/{docId} {
+        allow read: if ownsBooking(bookingId) || isAdmin();
+        allow create: if ownsBooking(bookingId)
+                      && docId in ['info', 'proof']
+                      && validPaymentDoc(request.resource.data);
+        allow update: if isAdmin()
+                      || (ownsBooking(bookingId)
+                          && docId in ['info', 'proof']
+                          && resource.data.status in ['waiting_verification', 'rejected']
+                          && validPaymentDoc(request.resource.data));
+        allow delete: if isAdmin();
+      }
+
+      // Pelunasan denda (setelah pengembalian): penalty_payment/info + penalty_payment/proof (foto Base64).
+      // Pemilik pesanan boleh kirim / kirim ulang selama status masih menunggu atau ditolak;
+      // admin yang mengubah status menjadi verified / rejected.
+      match /penalty_payment/{docId} {
+        allow read: if ownsBooking(bookingId) || isAdmin();
+        allow create: if ownsBooking(bookingId)
+                      && docId in ['info', 'proof']
+                      && validPenaltyDoc(bookingId, docId, request.resource.data);
+        allow update: if isAdmin()
+                      || (ownsBooking(bookingId)
+                          && docId in ['info', 'proof']
+                          && resource.data.status in ['waiting_verification', 'rejected']
+                          && validPenaltyDoc(bookingId, docId, request.resource.data));
+        allow delete: if isAdmin();
+      }
+
+      // Berita Acara Serah Terima (check out): hanya admin yang menulis; penyewa boleh membaca miliknya.
+      // info = data ringan; photo_*, odometer, damage_*, sign_* = gambar Base64 (< 900 KB per dokumen).
+      match /handover/{docId} {
+        allow read: if ownsBooking(bookingId) || isAdmin();
+        allow write: if isAdmin()
+                     && (docId == 'info'
+                         || (request.resource.data.data is string
+                             && request.resource.data.data.size() < 900000));
+      }
+
+      // Berita Acara Pengembalian (check in): sama seperti handover; info = data ringan, sisanya gambar Base64.
+      match /checkin/{docId} {
+        allow read: if ownsBooking(bookingId) || isAdmin();
+        allow write: if isAdmin()
+                     && (docId == 'info'
+                         || (request.resource.data.data is string
+                             && request.resource.data.data.size() < 900000));
+      }
+
+      // Permintaan penyewa ke admin (mis. ganti driver): satu dokumen 'driver_replacement' per pesanan.
+      match /requests/{reqId} {
+        allow read: if ownsBooking(bookingId) || isAdmin();
+        allow create: if ownsBooking(bookingId)
+                      && reqId == 'driver_replacement'
+                      && request.resource.data.userId == request.auth.uid
+                      && request.resource.data.status == 'open';
+        allow update, delete: if isAdmin();
+      }
+    }
+
+    // Pengumuman / promo (dikelola admin) yang tampil di menu Notifikasi semua penyewa.
+    // Field: title, body, category (promo / transaction / reminder), pill, code (kode promo), active, createdAt.
+    match /announcements/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    // Ulasan penyewa: satu dokumen per pesanan (id = bookingId), hanya setelah pesanan selesai.
+    // Admin dapat menyembunyikan ulasan yang tidak pantas dengan mengubah visible menjadi false.
+    // Query ulasan publik harus memakai filter visible == true.
+    match /reviews/{bookingId} {
+      allow get: if signedIn()
+                 && (resource == null
+                     || resource.data.visible == true
+                     || resource.data.userId == request.auth.uid
+                     || isAdmin());
+      allow list: if signedIn()
+                  && (resource.data.visible == true
+                      || resource.data.userId == request.auth.uid
+                      || isAdmin());
+      allow create: if ownsBooking(bookingId)
+                    && get(/databases/$(database)/documents/bookings/$(bookingId)).data.status == 'completed'
+                    && request.resource.data.userId == request.auth.uid
+                    && request.resource.data.bookingId == bookingId
+                    && request.resource.data.visible == true
+                    && request.resource.data.carRating in [1, 2, 3, 4, 5]
+                    && request.resource.data.text.size() <= 500
+                    && request.resource.data.photos.size() <= 3;
+      allow update, delete: if isAdmin();
+    }
+
+    // Profil driver (dikelola admin). Penyewa yang login boleh membaca profil publik & ulasan.
+    // Data sensitif (NIK, alamat lengkap, nomor SIM utuh) simpan di drivers/{id}/private/{doc}: hanya admin.
+    match /drivers/{driverId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+
+      match /reviews/{reviewId} {
+        allow read: if signedIn();
+        allow write: if isAdmin();
+      }
+      match /private/{docId} {
+        allow read, write: if isAdmin();
+      }
+    }
+
+    // Pengaturan tarif & denda (settings/pricing): semua pengguna login boleh membaca
+    // (tarif dipakai saat memesan), hanya admin yang boleh mengubah.
+    match /settings/{docId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+  }
+}

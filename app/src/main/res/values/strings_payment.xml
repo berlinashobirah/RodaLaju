@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pay_title">Pembayaran</string>
+    <string name="pay_timer_label">Selesaikan Pembayaran</string>
+    <string name="pay_timer_expired">Waktu Pembayaran Habis</string>
+    <string name="pay_deadline">Batas: %1$s</string>
+    <string name="pay_total_label">Total yang Harus Dibayar</string>
+    <string name="pay_status_waiting">Menunggu Bayar</string>
+    <string name="pay_status_expired">Kedaluwarsa</string>
+    <string name="pay_order_code">Kode Pesanan</string>
+    <string name="pay_copy">Salin</string>
+
+    <string name="pay_choose_account">Pilih Rekening Tujuan</string>
+    <string name="pay_auto_verified">Otomatis Terverifikasi</string>
+    <string name="pay_va_title">Transfer Bank (Virtual Account)</string>
+    <string name="pay_va_desc">BCA, Mandiri, BRI instant billing</string>
+    <string name="pay_va_number">Nomor Virtual Account</string>
+    <string name="pay_account_name">Atas Nama</string>
+    <string name="pay_qris_title">E-Wallet &amp; QRIS Instan</string>
+    <string name="pay_qris_desc">GoPay, OVO, ShopeePay, DANA</string>
+    <string name="pay_qris_hint">Pindai QRIS menggunakan aplikasi perbankan atau e-wallet pilihan Anda.</string>
+    <string name="pay_cash_title">Tunai Saat Serah Terima</string>
+    <string name="pay_cash_desc">Bayar langsung di kantor / kepada mitra</string>
+    <string name="pay_cash_note"><![CDATA[Silakan siapkan uang pas sebesar <b>%1$s</b> saat tim kami menyerahkan kunci kendaraan di lokasi penjemputan.]]></string>
+
+    <string name="pay_guide_title">Panduan Pembayaran Singkat</string>
+    <string name="pay_step_1">Transfer nominal tepat sesuai tagihan ke rekening Virtual Account yang dipilih.</string>
+    <string name="pay_step_2">Simpan struk transaksi atau tangkapan layar bukti transfer berhasil.</string>
+    <string name="pay_step_3">Unggah bukti di formulir bawah ini untuk verifikasi kilat otomatis (&lt; 15 menit).</string>
+
+    <string name="pay_proof_title">Bukti Pembayaran</string>
+    <string name="pay_proof_required">Wajib Diunggah</string>
+    <string name="pay_upload_title">Unggah Bukti Transfer</string>
+    <string name="pay_upload_hint">Format JPG atau PNG (maks. 5MB)</string>
+    <string name="pay_camera">Kamera</string>
+    <string name="pay_gallery">Galeri</string>
+    <string name="pay_uploaded">Terunggah</string>
+    <string name="pay_remove_cd">Hapus berkas</string>
+    <string name="pay_secure">Pembayaran terenkripsi 256-bit dan diawasi Bank Indonesia.</string>
+
+    <string name="pay_submit">Kirim Bukti Pembayaran</string>
+    <string name="pay_submit_cash">Konfirmasi Pembayaran Tunai</string>
+    <string name="pay_sending">Mengirim...</string>
+
+    <string name="pay_copied_order">Kode pesanan disalin</string>
+    <string name="pay_copied_va">Nomor VA disalin</string>
+    <string name="pay_proof_picked">Bukti pembayaran dipilih</string>
+    <string name="pay_proof_removed">Bukti transfer dihapus</string>
+    <string name="pay_proof_required_msg">Unggah bukti pembayaran terlebih dahulu.</string>
+    <string name="pay_expired_msg">Batas waktu pembayaran sudah habis.</string>
+    <string name="pay_error_size">Ukuran file maksimal 5MB.</string>
+    <string name="pay_error_read">Foto tidak bisa dibaca, pilih foto lain.</string>
+    <string name="pay_error_camera">Aplikasi kamera tidak tersedia.</string>
+    <string name="pay_sent">Bukti pembayaran terkirim. Menunggu verifikasi.</string>
+    <string name="pay_sent_cash">Pesanan dikonfirmasi. Siapkan uang pas saat serah terima.</string>
+</resources>

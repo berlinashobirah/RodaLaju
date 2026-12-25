@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ad_title">Dashboard Admin</string>
+    <string name="ad_ops">Admin Ops</string>
+    <string name="ad_pulse">Data terkini dari Firestore</string>
+    <string name="ad_greeting">Halo, %1$s 👋</string>
+    <string name="ad_role">Admin RodaLaju</string>
+    <string name="ad_refresh_cd">Muat ulang data</string>
+
+    <string name="ad_kpi_total">Total Mobil</string>
+    <string name="ad_kpi_unit">Unit</string>
+    <string name="ad_kpi_catalog">Katalog</string>
+    <string name="ad_kpi_avail">Mobil Tersedia</string>
+    <string name="ad_kpi_avail_sub">Siap Sewa</string>
+    <string name="ad_kpi_rented">Sedang Disewa</string>
+    <string name="ad_kpi_rented_sub">On Road</string>
+    <string name="ad_kpi_today">Pesanan Hari Ini</string>
+    <string name="ad_kpi_today_unit">Pesanan</string>
+    <string name="ad_kpi_today_sub">%1$d menunggu</string>
+    <string name="ad_kpi_today_none">Belum ada</string>
+    <string name="ad_kpi_today_done">Tidak ada yang menunggu</string>
+
+    <string name="ad_revenue">Pendapatan Bulan Ini</string>
+    <string name="ad_revenue_vs">dibandingkan bulan %1$s</string>
+    <string name="ad_urgent_title">%1$d Pesanan Perlu Tindakan Segera</string>
+    <string name="ad_urgent_none">Tidak Ada Tindakan Mendesak</string>
+    <string name="ad_urgent_sub">Verifikasi pembayaran &amp; penetapan driver</string>
+
+    <string name="ad_alerts_title">Tindakan Cepat &amp; Peringatan</string>
+    <string name="ad_alerts_count">%1$d Prioritas</string>
+    <string name="ad_alert_due_title">%1$d Unit Kembali Hari Ini</string>
+    <string name="ad_alert_due_tag">Segera</string>
+    <string name="ad_alert_late_title">%1$d Unit Terlambat Dikembalikan</string>
+    <string name="ad_alert_late_tag">Terlambat</string>
+    <string name="ad_alert_foot_due">Batas kembali sesuai jam ambil (toleransi %1$d jam)</string>
+    <string name="ad_alert_foot_late">Denda berjalan %1$s per jam</string>
+    <string name="ad_alert_item">%1$s • %2$s</string>
+
+    <string name="ad_chart_title">Tren Pendapatan</string>
+    <string name="ad_chart_sub">6 Bulan Terakhir (%1$s - %2$s)</string>
+    <string name="ad_chart_peak">Puncak Tertinggi</string>
+    <string name="ad_chart_cd">Grafik pendapatan 6 bulan terakhir</string>
+
+    <string name="ad_orders_title">Pesanan Perlu Tindakan</string>
+    <string name="ad_orders_sub">Prioritas konfirmasi &amp; penugasan</string>
+    <string name="ad_orders_count">%1$d Menunggu</string>
+    <string name="ad_orders_empty">Tidak ada pesanan yang perlu tindakan.</string>
+    <string name="ad_time_today">Hari ini, %1$s WIB</string>
+    <string name="ad_time_other">%1$s WIB</string>
+    <string name="ad_car_service">%1$s • %2$s</string>
+    <string name="ad_days">%1$d Hari Sewa</string>
+
+    <string name="ad_chip_verify">Bukti Bayar Diunggah</string>
+    <string name="ad_chip_assign">Menunggu Driver</string>
+    <string name="ad_chip_handover">Siap Serah Terima</string>
+    <string name="ad_chip_return">Jatuh Tempo Kembali</string>
+
+    <string name="ad_btn_verify">Verifikasi</string>
+    <string name="ad_btn_reject">Tolak</string>
+    <string name="ad_btn_assign">Tugaskan Driver</string>
+    <string name="ad_btn_handover">Serah Terima</string>
+    <string name="ad_btn_return">Terima Kembali</string>
+
+    <string name="ad_info_proof">Bukti transfer terlampir</string>
+    <string name="ad_info_no_proof">Bayar tunai saat serah terima</string>
+    <string name="ad_info_pickup_deliver">Antar ke: %1$s</string>
+    <string name="ad_info_pickup_pool">Ambil di Pool RodaLaju</string>
+    <string name="ad_info_driver">Driver: %1$s</string>
+    <string name="ad_info_return_date">Kembali %1$s</string>
+
+    <string name="ad_help_title">Ada kendala armada saat di jalan?</string>
+    <string name="ad_help_btn">Bantuan Dispatch</string>
+    <string name="ad_help_text">Halo, ini admin RodaLaju. Ada kendala armada yang perlu ditangani.</string>
+
+    <string name="ad_confirm_verify_title">Verifikasi Pembayaran?</string>
+    <string name="ad_confirm_verify_msg">Pesanan %1$s (%2$s) akan dikonfirmasi dan penyewa mendapat notifikasi.</string>
+    <string name="ad_confirm_reject_title">Tolak Bukti Pembayaran?</string>
+    <string name="ad_confirm_reject_msg">Penyewa akan melihat status “Bukti Ditolak” dan dapat mengirim ulang bukti.</string>
+    <string name="ad_confirm_handover_msg">Unit untuk pesanan %1$s diserahterimakan. Status menjadi Sedang Berjalan.</string>
+    <string name="ad_confirm_return_msg">Unit pesanan %1$s sudah dikembalikan dan diperiksa. Status menjadi Selesai.</string>
+    <string name="ad_confirm_yes">Ya, Lanjutkan</string>
+    <string name="ad_cancel">Batal</string>
+
+    <string name="ad_driver_pick_title">Pilih Driver</string>
+    <string name="ad_driver_option">%1$s • %2$s • %3$d trip</string>
+    <string name="ad_driver_option_short">%1$s</string>
+    <string name="ad_driver_none">Belum ada data driver di koleksi drivers.</string>
+
+    <string name="ad_done_verify">Pembayaran diverifikasi.</string>
+    <string name="ad_done_reject">Bukti pembayaran ditolak.</string>
+    <string name="ad_done_assign">Driver ditugaskan.</string>
+    <string name="ad_done_handover">Serah terima dicatat.</string>
+    <string name="ad_done_return">Pengembalian dicatat.</string>
+    <string name="ad_denied">Akses khusus admin.</string>
+    <string name="ad_wa_error">WhatsApp tidak dapat dibuka.</string>
+
+    <string name="pf_admin">Dasbor Admin</string>
+    <string name="pf_admin_sub">Kelola pesanan, driver, dan armada</string>
+</resources>

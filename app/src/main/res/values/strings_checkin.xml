@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pengembalian (Check In) — admin -->
+<resources>
+    <string name="ci_title">Pengembalian (Check In)</string>
+    <string name="ci_status">Proses Kembali</string>
+    <string name="ci_tenant_label">Penyewa</string>
+    <string name="ci_phone_none">No. HP belum diisi</string>
+    <string name="ci_schedule_label">Jadwal Pengembalian</string>
+    <string name="ci_schedule_value">%1$s, %2$s</string>
+    <string name="ci_on_time">Tepat waktu</string>
+    <string name="ci_late">Terlambat %1$s</string>
+    <string name="ci_arrived">Masuk: %1$s WIB</string>
+    <string name="ci_duration_hm">%1$dj %2$dm</string>
+    <string name="ci_duration_m">%1$dm</string>
+    <string name="ci_plate_none">Plat -</string>
+
+    <!-- 1. Odometer -->
+    <string name="ci_s1_title">Odometer</string>
+    <string name="ci_km_start">KM Awal (Check-out)</string>
+    <string name="ci_km_end">KM Akhir (Check-in)</string>
+    <string name="ci_used_nolimit">Total pakai: %1$s KM</string>
+    <string name="ci_used_none">Isi KM akhir untuk menghitung pemakaian</string>
+    <string name="ci_badge_ok">Aman</string>
+    <string name="ci_odo_photo">Foto Odometer</string>
+    <string name="ci_odo_photo_done">Foto Odometer Terverifikasi</string>
+    <string name="ci_km_invalid">KM akhir lebih kecil dari KM awal.</string>
+
+    <!-- 2. BBM -->
+    <string name="ci_s2_title">Tingkat BBM Saat Masuk</string>
+    <string name="ci_fuel_start">Awal: %1$d/8 Bar</string>
+    <string name="ci_fuel_now">Posisi: %1$d / 8 Bar</string>
+    <string name="ci_fuel_short">Kurang %1$d Bar</string>
+    <string name="ci_fuel_ok">Sesuai</string>
+    <string name="ci_fuel_fee">Biaya BBM (%1$d strip × %2$s)</string>
+
+    <!-- 3. Kondisi -->
+    <string name="ci_s3_title">Pemeriksaan Kondisi &amp; Bodi</string>
+    <string name="ci_body">Bodi Luar &amp; Kaca</string>
+    <string name="ci_body_ref">Saat serah terima: %1$s</string>
+    <string name="ci_body_ref_none">Saat serah terima: tidak ada catatan kerusakan.</string>
+    <string name="ci_body_none">Aman</string>
+    <string name="ci_body_scratch">Goresan Baru</string>
+    <string name="ci_body_dent">Penyok / Cat</string>
+    <string name="ci_panels">Jumlah panel tergores (× %1$s)</string>
+    <string name="ci_dent_hint">Biaya bengkel (min. %1$s)</string>
+    <string name="ci_damage_note_hint">Catatan kerusakan baru (opsional)</string>
+    <string name="ci_cabin">Kebersihan Kabin</string>
+    <string name="ci_cabin_ok">Bersih</string>
+    <string name="ci_cabin_stain">Noda Jok / Karpet</string>
+    <string name="ci_cabin_hint">Kotor ringan tidak dikenai biaya.</string>
+    <string name="ci_docs">Dokumen &amp; Kelengkapan</string>
+    <string name="ci_docs_hint">Hilangkan centang bila barang tidak dikembalikan.</string>
+    <string name="ci_doc_stnk">STNK asli</string>
+    <string name="ci_doc_stnk_plate">STNK asli (%1$s)</string>
+    <string name="ci_doc_key">Kunci &amp; remote</string>
+    <string name="ci_doc_toolkit">Toolkit &amp; segitiga pengaman</string>
+    <string name="ci_missing_fee">Hilang: %1$s</string>
+    <string name="ci_missing_note">Hilang: diganti sesuai harga</string>
+    <string name="ci_badge_issue">Ada Temuan</string>
+
+    <!-- 4. Settlement -->
+    <string name="ci_s4_title">Rincian Biaya Tambahan</string>
+    <string name="ci_charge_late">Keterlambatan Pengembalian</string>
+    <string name="ci_charge_late_detail">Terlambat %1$s, toleransi %2$d jam (%3$d jam × %4$s)</string>
+    <string name="ci_charge_fuel">Selisih Tingkat BBM</string>
+    <string name="ci_charge_fuel_detail">%1$d strip × %2$s</string>
+    <string name="ci_charge_damage">Kerusakan Bodi</string>
+    <string name="ci_charge_damage_scratch">%1$d panel × %2$s</string>
+    <string name="ci_charge_damage_dent">Penyok / cat rusak (sesuai bengkel)</string>
+    <string name="ci_charge_clean">Kebersihan Kabin</string>
+    <string name="ci_charge_clean_detail">Noda jok / karpet</string>
+    <string name="ci_charge_loss">Kehilangan Kelengkapan</string>
+    <string name="ci_none_detail">Tidak ada</string>
+    <string name="ci_total">Total Biaya Tambahan</string>
+    <string name="ci_banner_due">Kekurangan Ditagih ke Penyewa</string>
+    <string name="ci_banner_clear">Tidak Ada Biaya Tambahan</string>
+    <string name="ci_banner_due_note">Status pesanan menjadi Menunggu Pelunasan Denda</string>
+    <string name="ci_banner_clear_note">Pesanan langsung selesai</string>
+
+    <!-- 5. Tanda tangan -->
+    <string name="ci_s5_title">Tanda Tangan Digital</string>
+    <string name="ci_sign_reset">Reset Tanda Tangan</string>
+    <string name="ci_sign_customer">Penyewa (%1$s)</string>
+    <string name="ci_sign_admin">Admin (%1$s)</string>
+
+    <!-- Bar bawah -->
+    <string name="ci_bast">Berita Acara</string>
+    <string name="ci_submit_due">Selesaikan &amp; Tagih</string>
+    <string name="ci_submit_clear">Selesaikan Pesanan</string>
+    <string name="ci_submitting">Menyimpan…</string>
+    <string name="ci_confirm_title">Selesaikan pengembalian?</string>
+    <string name="ci_confirm_due">Total denda %1$s. Kekurangan %2$s ditagih ke penyewa; pesanan %3$s menjadi Menunggu Pelunasan Denda.</string>
+    <string name="ci_confirm_clear">Tidak ada biaya tambahan. Pesanan %1$s ditandai selesai.</string>
+    <string name="ci_confirm_yes">Ya, Selesaikan</string>
+    <string name="ci_done_completed">Pengembalian dicatat. Pesanan selesai.</string>
+    <string name="ci_done_due">Pengembalian dicatat. Denda menunggu pelunasan.</string>
+
+    <!-- Validasi -->
+    <string name="ci_need_start">Isi KM awal (data serah terima tidak ditemukan).</string>
+    <string name="ci_need_end">Isi KM akhir yang valid.</string>
+    <string name="ci_need_dent">Isi biaya bengkel untuk penyok / cat rusak.</string>
+    <string name="ci_need_sign">Kedua pihak wajib tanda tangan.</string>
+    <string name="ci_not_ongoing">Pesanan ini tidak sedang berjalan, jadi tidak bisa diproses pengembaliannya.</string>
+
+    <string name="ci_share_text">BERITA ACARA PENGEMBALIAN — RodaLaju\nPesanan: %1$s\nMobil: %2$s\nPenyewa: %3$s\nMasuk: %4$s\nBBM: %5$d/8 → %6$d/8 bar\nRincian:\n%7$s\nTotal biaya tambahan: %8$s\nHarus dibayar penyewa: %9$s\nPetugas: %10$s</string>
+</resources>

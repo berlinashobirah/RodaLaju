@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_bright">#F8F9FB</color>
+    <color name="primary_fixed">#D3E4FF</color>
+    <color name="primary_fixed_dim">#AEC8F0</color>
+    <color name="on_primary_fixed">#001C38</color>
+    <color name="tertiary_fixed">#EDE3B8</color>
+    <color name="on_tertiary_fixed">#201C02</color>
+    <color name="tertiary_fixed_dim">#D1C79D</color>
+    <color name="on_tertiary_fixed_variant">#4D4727</color>
+    <color name="secondary_fixed_dim">#FFB95F</color>
+
+    <!-- alpha -->
+    <color name="primary_40">#6600152D</color>
+    <color name="primary_container_80">#CC0B2A4A</color>
+    <color name="primary_85">#D900152D</color>
+    <color name="surface_90">#E6F8F9FB</color>
+    <color name="primary_30">#4D00152D</color>
+    <color name="secondary_container_15">#26FEA619</color>
+    <color name="secondary_container_20">#33FEA619</color>
+    <color name="secondary_container_25">#40FEA619</color>
+    <color name="secondary_fixed_50">#80FFDDB8</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_5">#0DFFFFFF</color>
+    <color name="white_15">#26FFFFFF</color>
+    <color name="surface_variant_90">#E6E1E2E4</color>
+    <color name="outline_variant_60">#99C4C6CF</color>
+</resources>

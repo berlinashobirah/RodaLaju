@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kelola Pesanan (admin) -->
+    <string name="ao_title">Kelola Pesanan</string>
+    <string name="ao_badge">Admin Ops</string>
+    <string name="ao_subtitle">RodaLaju Operasional</string>
+    <string name="ao_search_hint">Cari kode, penyewa, mobil, plat...</string>
+    <string name="ao_sort_cd">Urutkan</string>
+    <string name="ao_sort_newest">Terbaru dibuat</string>
+    <string name="ao_sort_oldest">Terlama dibuat</string>
+    <string name="ao_sort_pickup">Tanggal ambil terdekat</string>
+    <string name="ao_sort_total">Total tertinggi</string>
+
+    <string name="ao_chip_all">Semua (%1$d)</string>
+    <string name="ao_chip_action">Perlu Tindakan (%1$d)</string>
+    <string name="ao_chip_waiting">Menunggu (%1$d)</string>
+    <string name="ao_chip_confirmed">Dikonfirmasi (%1$d)</string>
+    <string name="ao_chip_ongoing">Berjalan (%1$d)</string>
+    <string name="ao_chip_done">Selesai (%1$d)</string>
+    <string name="ao_chip_closed">Batal / Ditolak (%1$d)</string>
+
+    <string name="ao_dates">%1$s – %2$s</string>
+    <string name="ao_time_at">Ambil %1$s • kembali %2$s WIB</string>
+    <string name="ao_info_second">%1$s • %2$s</string>
+    <string name="ao_btn_detail">Lihat Detail</string>
+    <string name="ao_empty">Tidak ada pesanan yang cocok.</string>
+    <string name="ao_load_failed">Daftar pesanan belum termuat. Periksa koneksi lalu coba lagi.</string>
+    <string name="ao_retry">Coba lagi</string>
+
+    <!-- Dialog detail -->
+    <string name="ao_detail_close">Tutup</string>
+    <string name="ao_line">%1$s: %2$s</string>
+    <string name="ao_l_status">Status</string>
+    <string name="ao_l_created">Dibuat</string>
+    <string name="ao_l_customer">Penyewa</string>
+    <string name="ao_l_car">Mobil</string>
+    <string name="ao_l_service">Layanan</string>
+    <string name="ao_l_dates">Tanggal sewa</string>
+    <string name="ao_l_pickup">Pengambilan</string>
+    <string name="ao_l_payment">Pembayaran</string>
+    <string name="ao_l_driver">Driver</string>
+    <string name="ao_l_rent">Biaya sewa</string>
+    <string name="ao_l_driver_fee">Biaya sopir</string>
+    <string name="ao_l_out_town">Tambahan luar kota</string>
+    <string name="ao_l_delivery">Biaya antar</string>
+    <string name="ao_l_discount">Diskon</string>
+    <string name="ao_l_total">Total</string>
+    <string name="ao_paid">Lunas</string>
+    <string name="ao_car_plate">%1$s (%2$s)</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="success_badge">Transaksi Berhasil Dicatat</string>
+    <string name="success_title">Pesanan Berhasil Dibuat!</string>
+    <string name="success_msg_transfer">Terima kasih! Bukti pembayaran Anda sedang diverifikasi oleh admin. Kami akan mengirimkan notifikasi saat unit siap.</string>
+    <string name="success_msg_cash">Terima kasih! Pesanan Anda menunggu konfirmasi admin. Siapkan uang pas saat serah terima unit.</string>
+
+    <string name="success_booking_no">No. Reservasi</string>
+    <string name="success_copy_cd">Salin kode reservasi</string>
+    <string name="success_status_verifying">Verifikasi Pembayaran</string>
+    <string name="success_status_cash">Menunggu Konfirmasi</string>
+
+    <string name="success_seats">%1$d Kursi</string>
+    <string name="success_period">Periode Sewa</string>
+    <string name="success_period_from">%1$s (%2$s)</string>
+    <string name="success_period_to">s/d %1$s (%2$s)</string>
+    <string name="success_service">Jenis Layanan</string>
+    <string name="success_service_join">%1$s • %2$s</string>
+    <string name="success_loc_deliver">Antar ke Alamat</string>
+    <string name="success_loc_pool">Ambil di Pool</string>
+    <string name="success_guarantee">Jaminan Dipilih</string>
+    <string name="success_total">Total Pembayaran</string>
+    <string name="success_method_qris">QRIS / E-Wallet</string>
+    <string name="success_method_cash">Tunai saat serah terima</string>
+    <string name="success_pay_verifying">Menunggu Verifikasi</string>
+    <string name="success_pay_cash">Bayar Tunai</string>
+
+    <string name="success_next_title">Langkah Selanjutnya</string>
+    <string name="success_eta_transfer">Estimasi 15 Menit</string>
+    <string name="success_eta_cash">Segera</string>
+    <string name="success_step1_transfer_title">Verifikasi Dokumen &amp; Finansial</string>
+    <string name="success_step1_transfer_desc">Admin memvalidasi slip bukti pembayaran dan KTP Anda secara teliti (&lt; 15 menit).</string>
+    <string name="success_step1_cash_title">Konfirmasi Pesanan</string>
+    <string name="success_step1_cash_desc">Admin mengonfirmasi ketersediaan unit dan jadwal sewa Anda.</string>
+    <string name="success_step2_deliver_title">Pengantaran Armada</string>
+    <string name="success_step2_deliver_desc">Driver staf RodaLaju mengantarkan %1$s langsung ke titik lokasi jemput Anda.</string>
+    <string name="success_step2_pool_title">Pengambilan di Pool</string>
+    <string name="success_step2_pool_desc">Datang ke pool RodaLaju pada jadwal ambil untuk mengambil %1$s.</string>
+    <string name="success_step3_self_title">Pengecekan Fisik &amp; Kunci</string>
+    <string name="success_step3_self_desc">Inspeksi bodi bersama, tanda tangan berita acara digital, dan serah terima kunci mobil.</string>
+    <string name="success_step3_driver_title">Pengecekan Unit &amp; Sopir</string>
+    <string name="success_step3_driver_desc">Inspeksi bodi bersama dan perkenalan sopir sebelum perjalanan dimulai.</string>
+
+    <string name="success_btn_detail">Lihat Detail Pesanan</string>
+    <string name="success_btn_home">Kembali ke Beranda</string>
+    <string name="success_help_prefix">Butuh bantuan mendesak? </string>
+    <string name="success_help_link">WhatsApp CS RodaLaju</string>
+    <string name="success_wa_text">Halo RodaLaju, saya butuh bantuan untuk pesanan %1$s.</string>
+    <string name="success_wa_error">WhatsApp tidak dapat dibuka.</string>
+    <string name="success_copied">Kode booking berhasil disalin!</string>
+
+    <string name="success_msg_verified">Terima kasih! Pembayaran Anda sudah terverifikasi. Tim kami sedang menyiapkan unit untuk Anda.</string>
+    <string name="success_msg_rejected">Bukti pembayaran Anda belum dapat kami terima. Silakan hubungi CS RodaLaju untuk bantuan.</string>
+    <string name="success_status_verified">Pembayaran Terverifikasi</string>
+    <string name="success_status_rejected">Bukti Ditolak</string>
+    <string name="success_pay_paid">Lunas</string>
+    <string name="success_pay_rejected">Ditolak</string>
+    <string name="success_pay_waiting">Menunggu Pembayaran</string>
+    <string name="success_retry">Coba Lagi</string>
+</resources>

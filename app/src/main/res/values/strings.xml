@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RodaLaju</string>
+    <string name="brand_name">RodaLaju</string>
+    <string name="tagline">Sewa Mudah, Perjalanan Nyaman</string>
+
+    <!-- Umum -->
+    <string name="cd_back">Kembali</string>
+    <string name="cd_notifications">Notifikasi</string>
+    <string name="cd_toggle_password">Tampilkan atau sembunyikan kata sandi</string>
+    <string name="cd_favorite">Simpan favorit</string>
+    <string name="cd_filter">Buka filter</string>
+    <string name="toast_soon">Segera hadir</string>
+    <string name="placeholder_soon">Halaman %1$s segera hadir</string>
+
+    <!-- Splash -->
+    <string name="splash_live">Layanan Aktif 24/7</string>
+    <string name="splash_verified">Terverifikasi</string>
+    <string name="splash_pill">Premium Car Mobility</string>
+    <string name="splash_tagline_1">Sewa Mudah, </string>
+    <string name="splash_tagline_2">Perjalanan Nyaman</string>
+    <string name="splash_desc">Solusi armada terpercaya lepas kunci dan pengemudi profesional di seluruh Indonesia.</string>
+    <string name="splash_loading">Menyiapkan armada terbaik...</string>
+    <string name="splash_pillar1_title">100% Siap</string>
+    <string name="splash_pillar1_desc">Higienis &amp; Terawat</string>
+    <string name="splash_pillar2_title">Bantuan Kilat</string>
+    <string name="splash_pillar2_desc">Pendampingan 24 Jam</string>
+    <string name="splash_trusted">Aplikasi Rental Mobil Terpercaya #1 di Indonesia</string>
+    <string name="splash_company">PT Roda Laju Nusantara</string>
+    <string name="splash_version">v2.4.0</string>
+
+    <!-- Onboarding -->
+    <string name="ob_brand_sub">Rental Indonesia</string>
+    <string name="ob_skip">Lewati</string>
+    <string name="ob_next">Lanjut</string>
+    <string name="ob_explore">Jelajahi Mobil</string>
+    <string name="ob_start">Mulai Sekarang</string>
+    <string name="ob1_badge">Armada Baru 2024</string>
+    <string name="ob1_pill">100% Terverifikasi</string>
+    <string name="ob1_kicker">Pilihan Lengkap</string>
+    <string name="ob1_title">Pilih Mobil Favoritmu</string>
+    <string name="ob1_desc">Ratusan pilihan armada bersih, prima, dan siap jalan mulai dari city car hingga SUV premium keluarga.</string>
+    <string name="ob1_t1">Nyaman &amp; Wangi</string>
+    <string name="ob1_t2">Rutin Servis</string>
+    <string name="ob1_t3">Bensin Penuh</string>
+    <string name="ob2_badge">Konfirmasi Instan</string>
+    <string name="ob2_pill">Transaksi Aman</string>
+    <string name="ob2_kicker">Tanpa Ribet</string>
+    <string name="ob2_title">Pesan &amp; Bayar Mudah</string>
+    <string name="ob2_desc">Proses cepat dalam hitungan menit, opsi pembayaran transfer bank, kartu kredit, dan QRIS otomatis tanpa deposit berbelit.</string>
+    <string name="ob2_t1">QRIS &amp; VA</string>
+    <string name="ob2_t2">Faktur Digital</string>
+    <string name="ob2_t3">Bebas Resiko</string>
+    <string name="ob3_badge">Paling Disukai</string>
+    <string name="ob3_pill">Asuransi All-Risk</string>
+    <string name="ob3_kicker">Perjalanan Tenang</string>
+    <string name="ob3_title">Berkendara Nyaman</string>
+    <string name="ob3_desc">Pilihan sewa lepas kunci bebas eksplorasi atau dengan sopir ramah berpengalaman dan terverifikasi sertifikasi SKCK.</string>
+    <string name="ob3_t1">Lepas Kunci</string>
+    <string name="ob3_t2">+ Sopir Handal</string>
+    <string name="ob3_t3">Bantuan 24/7</string>
+
+    <!-- Login -->
+    <string name="login_chip">Sewa Mobil Cepat &amp; Aman</string>
+    <string name="login_title">Selamat Datang Kembali!</string>
+    <string name="login_subtitle">Masuk ke akun RodaLaju untuk kemudahan sewa mobil impianmu</string>
+    <string name="role_customer">Pelanggan</string>
+    <string name="role_admin">Admin Fleet</string>
+    <string name="login_identity_label">Email</string>
+    <string name="badge_customer">Akses Penyewa</string>
+    <string name="badge_admin">Portal Staff &amp; Mitra</string>
+    <string name="login_identity_hint">contoh@email.com</string>
+    <string name="login_password_label">Kata Sandi</string>
+    <string name="login_password_hint">Masukkan kata sandi</string>
+    <string name="login_remember">Ingat saya</string>
+    <string name="login_forgot">Lupa kata sandi?</string>
+    <string name="login_submit">Masuk</string>
+    <string name="login_submit_admin">Masuk Dashboard Admin</string>
+    <string name="login_verifying">Memverifikasi...</string>
+    <string name="login_success">Berhasil!</string>
+    <string name="login_or">atau masuk dengan</string>
+    <string name="login_google">Google</string>
+    <string name="login_whatsapp">WhatsApp</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="login_register">Daftar Sekarang</string>
+    <string name="login_perk_title">Booking Instan 5 Menit</string>
+    <string name="login_perk_desc">Lepas kunci atau dengan pengemudi</string>
+    <string name="login_oauth">Mengalihkan ke autentikasi satu klik %1$s...</string>
+    <string name="login_forgot_sent">Tautan pemulihan kata sandi telah dikirim ke: %1$s</string>
+    <string name="login_forgot_empty">Silakan isi Email terlebih dahulu.</string>
+    <string name="login_admin_soon">Dashboard admin segera hadir</string>
+    <string name="error_identifier_invalid">Masukkan email yang valid</string>
+    <string name="error_password_short">Kata sandi minimal 8 karakter</string>
+
+    <!-- Register -->
+    <string name="register_title">Buat Akun Baru</string>
+    <string name="register_subtitle">Daftar dan nikmati perjalanan tanpa ribet bersama RodaLaju.</string>
+    <string name="reg_name_label">Nama Lengkap</string>
+    <string name="reg_name_hint">Sesuai KTP (contoh: Rizky Pratama)</string>
+    <string name="reg_email_label">Alamat Email</string>
+    <string name="reg_email_hint">nama@email.com</string>
+    <string name="reg_phone_label">Nomor Handphone / WhatsApp</string>
+    <string name="reg_phone_hint">812 3456 7890</string>
+    <string name="reg_phone_prefix">+62</string>
+    <string name="reg_password_label">Kata Sandi</string>
+    <string name="reg_password_hint">Min. 8 karakter kombinasi</string>
+    <string name="strength_label">Kekuatan Sandi</string>
+    <string name="strength_empty">Belum diisi</string>
+    <string name="strength_weak">Lemah</string>
+    <string name="strength_fair">Cukup</string>
+    <string name="strength_strong">Kuat</string>
+    <string name="strength_very">Sangat Kuat</string>
+    <string name="strength_hint">8+ karakter, kombinasi huruf besar, angka, dan simbol.</string>
+    <string name="reg_confirm_label">Konfirmasi Kata Sandi</string>
+    <string name="reg_confirm_hint">Ketik ulang kata sandi</string>
+    <string name="match_default">Ketik ulang kata sandi Anda</string>
+    <string name="match_ok">Kata sandi cocok dan siap digunakan</string>
+    <string name="match_bad">Kata sandi belum sama</string>
+    <string name="reg_agreement">Saya setuju dengan <b><u>Syarat dan Ketentuan</u></b> serta <b><u>Kebijakan Privasi</u></b> RodaLaju Rental.</string>
+    <string name="reg_submit">Daftar</string>
+    <string name="reg_assure_title">Garansi Mobil Bersih &amp; Terawat</string>
+    <string name="reg_assure_desc">Perjalanan tenang dengan armada terverifikasi</string>
+    <string name="reg_have_account">Sudah punya akun?</string>
+    <string name="reg_login_link">Masuk di sini</string>
+    <string name="reg_success">Pendaftaran berhasil! Lanjut unggah dokumen.</string>
+    <string name="error_name_required">Nama lengkap wajib diisi</string>
+    <string name="error_email_invalid">Alamat email tidak valid</string>
+    <string name="error_phone_invalid">Nomor HP 9-12 digit setelah +62</string>
+    <string name="error_password_mismatch">Kata sandi tidak sama</string>
+    <string name="error_agreement">Setujui syarat dan ketentuan terlebih dahulu</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_cars">Mobil</string>
+    <string name="nav_orders">Pesanan</string>
+    <string name="nav_favorites">Favorit</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Beranda -->
+    <string name="home_greeting">Halo, %1$s 👋</string>
+    <string name="home_location">Jakarta Selatan</string>
+    <string name="home_search_hint">Cari mobil impian atau tujuan...</string>
+    <string name="mode_self">Lepas Kunci</string>
+    <string name="mode_driver">Dengan Supir</string>
+    <string name="mode_airport">Bandara</string>
+    <string name="promo_code">KODE: ROADTRIP25</string>
+    <string name="promo_valid">Berlaku s.d. 31 Desember 2026</string>
+    <string name="promo_title">Spesial Liburan: Diskon 25% Avanza &amp; Zenix</string>
+    <string name="promo_desc">Nikmati kebebasan perjalanan keliling kota atau destinasi alam dengan armada bersih bergaransi prima.</string>
+    <string name="promo_old">Rp 850rb</string>
+    <string name="promo_new">Rp 650rb</string>
+    <string name="promo_per_day">/hari</string>
+    <string name="promo_claim">Klaim Promo</string>
+    <string name="promo_claimed">Promo Tersimpan</string>
+    <string name="category_title">Kategori Mobil</string>
+    <string name="category_hint">Fleksibel Sewa</string>
+    <string name="cat_all">Semua</string>
+    <string name="popular_title">Mobil Populer</string>
+    <string name="popular_desc">Paling sering dipesan traveler</string>
+    <string name="see_all">Lihat Semua</string>
+    <string name="car_from">Mulai dari</string>
+    <string name="car_per_day">/hari</string>
+    <string name="car_rent">Sewa Sekarang</string>
+    <string name="car_year">Tahun %1$d</string>
+    <string name="car_reviews">(%1$d ulasan)</string>
+    <string name="car_seats">%1$d Kursi</string>
+    <string name="empty_list">Belum ada mobil untuk tipe ini</string>
+    <string name="why_title">Mengapa RodaLaju?</string>
+    <string name="why1_title">Armada 100% Bersih &amp; Terawat</string>
+    <string name="why1_desc">Disinfeksi menyeluruh sebelum serah terima unit.</string>
+    <string name="why2_title">Bisa Lepas Kunci / Sopir</string>
+    <string name="why2_desc">Bebas pilih rute sendiri atau duduk santai ditemani supir ramah.</string>
+    <string name="why3_title">Asuransi Perjalanan Lengkap</string>
+    <string name="why3_desc">Proteksi all-risk dan bantuan darurat 24/7 di jalan.</string>
+</resources>

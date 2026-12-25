@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="od_title">Detail Pesanan</string>
+    <string name="od_booking_no">No. Booking:</string>
+
+    <string name="od_banner_waiting_payment">Selesaikan Pembayaran</string>
+    <string name="od_banner_waiting_verification">Pembayaran Sedang Diverifikasi</string>
+    <string name="od_banner_confirmed">Pesanan Dikonfirmasi</string>
+    <string name="od_banner_ongoing">Unit Sedang Anda Gunakan</string>
+    <string name="od_banner_penalty_due">Ada Denda Belum Lunas</string>
+    <string name="od_banner_completed">Pesanan Selesai</string>
+    <string name="od_banner_cancelled">Pesanan Dibatalkan</string>
+    <string name="od_banner_rejected">Pesanan Ditolak</string>
+    <string name="od_banner_expired">Pesanan Kedaluwarsa</string>
+
+    <string name="od_ticket_title">Tiket Digital Verifikasi</string>
+    <string name="od_ticket_verified">Terverifikasi</string>
+    <string name="od_ticket_hint">Tunjukkan QR Code ini kepada Driver / Petugas saat serah terima unit</string>
+    <string name="od_ticket_share">Bagikan / Simpan Tiket</string>
+    <string name="od_ticket_share_text">Tiket RodaLaju %1$s</string>
+    <string name="od_ticket_share_title">Bagikan tiket</string>
+
+    <string name="od_timeline_title">Status Pengantaran</string>
+    <string name="od_live">Live Update</string>
+    <string name="od_otw">OTW</string>
+    <string name="od_step_payment">Pembayaran Diverifikasi</string>
+    <string name="od_step_driver">Driver Ditugaskan</string>
+    <string name="od_step_delivery">Pengantaran Armada</string>
+    <string name="od_step_pool">Pengambilan di Pool</string>
+    <string name="od_step_handover">Serah Terima &amp; Inspeksi</string>
+    <string name="od_step_return">Pengembalian Selesai</string>
+    <string name="od_sub_payment_wait">Menunggu pembayaran Anda</string>
+    <string name="od_sub_payment_check">Bukti pembayaran sedang diperiksa admin</string>
+    <string name="od_sub_payment_done">Pembayaran valid</string>
+    <string name="od_sub_driver_wait">Menunggu penugasan admin</string>
+    <string name="od_sub_delivery_otw">Sedang menuju ke %1$s</string>
+    <string name="od_sub_delivery_otw_eta">Sedang menuju ke %1$s (Est. %2$s)</string>
+    <string name="od_sub_delivery_plan">Armada akan diantar ke %1$s</string>
+    <string name="od_sub_delivery_arrived">Armada sudah tiba di lokasi</string>
+    <string name="od_step_handover_driver">Serah Terima ke Sopir</string>
+    <string name="od_sub_handover_driver">Unit diserahkan ke sopir di pool, lalu sopir langsung berangkat ke lokasi Anda</string>
+    <string name="od_sub_handover_driver_wait">Admin menyerahkan unit ke sopir di pool sebelum berangkat</string>
+    <string name="od_sub_delivery_driver_wait">Sopir berangkat dari pool tepat setelah serah terima, tiba sesuai jam ambil</string>
+    <string name="od_banner_en_route">Sopir Menuju Lokasi Anda</string>
+    <string name="od_sub_pool">Ambil unit di Pool RodaLaju sesuai jadwal ambil</string>
+    <string name="od_timeline_return_plan">%1$s, %2$s WIB</string>
+    <string name="od_sub_handover">Pengecekan kondisi fisik dan checklist kelengkapan</string>
+
+    <string name="od_vehicle_title">Armada Pilihan</string>
+    <string name="od_vehicle_meta">Tahun %1$d • %2$d Penumpang</string>
+    <string name="od_loc_deliver">Lokasi Titik Jemput</string>
+    <string name="od_loc_pool">Lokasi Pengambilan</string>
+    <string name="od_loc_pool_value">Pool RodaLaju</string>
+    <string name="od_period">Periode Rental (%1$d Jam)</string>
+    <string name="od_period_value">%1$s, %3$s WIB — %2$s, %4$s WIB</string>
+
+    <string name="od_driver_title">Driver Bertugas</string>
+    <string name="od_driver_rating">%1$s (%2$d trip)</string>
+
+    <string name="od_pay_title">Rincian Pembayaran</string>
+    <string name="od_pay_total">Total Dibayar</string>
+    <string name="od_pay_unpaid">Belum dibayar</string>
+    <string name="od_pay_paid_via">Lunas via %1$s</string>
+    <string name="od_pay_waiting_via">Menunggu verifikasi • %1$s</string>
+    <string name="od_pay_cash">Bayar tunai saat serah terima</string>
+
+    <string name="od_late_title">Kebijakan Keterlambatan</string>
+    <string name="od_late_ok">Toleransi keterlambatan %1$d jam dari jadwal selesai. Lebih dari itu dikenai denda %2$s per jam.</string>
+    <string name="od_late_penalty">Ada denda yang belum lunas. Bayar dendanya lewat tombol di bawah.</string>
+
+    <string name="od_contact_cs">Hubungi CS</string>
+    <string name="od_extend">Perpanjang</string>
+    <string name="od_extend_soon">Fitur perpanjang sewa segera hadir.</string>
+    <string name="od_cancel_order">Batalkan Pesanan</string>
+
+    <string name="od_cancel_title">Batalkan Pesanan?</string>
+    <string name="od_cancel_unpaid">Pesanan ini belum dibayar, jadi pembatalan tidak dikenai biaya.</string>
+    <string name="od_cancel_over48">Dibatalkan lebih dari 48 jam sebelum pengambilan: dana dikembalikan 100 persen dikurangi biaya admin Rp 25.000.\nEstimasi pengembalian: %1$s.</string>
+    <string name="od_cancel_24_48">Dibatalkan 24 sampai 48 jam sebelum pengambilan: dana dikembalikan 50 persen dari total.\nEstimasi pengembalian: %1$s.</string>
+    <string name="od_cancel_under24">Dibatalkan kurang dari 24 jam sebelum pengambilan: tidak ada pengembalian dana (0 persen).</string>
+    <string name="od_cancel_confirm">Ya, Batalkan</string>
+    <string name="od_cancel_back">Kembali</string>
+    <string name="od_cancel_done">Pesanan dibatalkan.</string>
+</resources>

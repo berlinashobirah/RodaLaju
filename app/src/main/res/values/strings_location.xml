@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pilih Lokasi (Beranda & Daftar Mobil) -->
+    <string name="loc_all">Semua Lokasi</string>
+    <string name="loc_title">Pilih Lokasi</string>
+    <string name="loc_subtitle">Mobil yang tampil menyesuaikan kota yang kamu pilih.</string>
+    <string name="loc_detect">Gunakan lokasi saat ini</string>
+    <string name="loc_detect_hint">Deteksi otomatis dari GPS HP</string>
+    <string name="loc_detecting">Mendeteksi lokasi…</string>
+    <string name="loc_section">Kota Layanan</string>
+    <string name="loc_car_count">%1$d mobil</string>
+    <string name="loc_denied">Izin lokasi ditolak. Pilih kota secara manual, atau izinkan lokasi di Pengaturan HP.</string>
+    <string name="loc_off">Lokasi HP sedang mati. Nyalakan lokasi lalu coba lagi.</string>
+    <string name="loc_failed">Lokasi belum bisa dideteksi. Coba lagi di tempat terbuka.</string>
+    <string name="loc_detected">Lokasi terdeteksi: %1$s</string>
+    <string name="loc_far">Belum ada armada di sekitarmu. Ditampilkan kota terdekat: %1$s (± %2$d km)</string>
+    <string name="cd_choose_location">Pilih lokasi</string>
+    <string name="cd_close_sheet">Tutup</string>
+</resources>

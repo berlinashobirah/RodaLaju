@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gradasi gelap di bagian bawah foto supaya teks putih terbaca -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="#E600152D"
+        android:startColor="#00000000" />
+</shape>

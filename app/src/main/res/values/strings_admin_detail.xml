@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ao_sec_order">Pesanan</string>
+    <string name="ao_sec_rent">Sewa</string>
+    <string name="ao_sec_payment">Pembayaran</string>
+    <string name="ao_sec_proof">Bukti yang dikirim</string>
+    <string name="ao_proof_loading">Memuat bukti…</string>
+    <string name="ao_proof_payment">Bukti pembayaran</string>
+    <string name="ao_proof_penalty">Bukti pembayaran denda</string>
+    <string name="ao_proof_ktp">Foto KTP penyewa</string>
+    <string name="ao_proof_sim">Foto SIM penyewa</string>
+    <string name="ao_proof_none">Belum ada foto yang dikirim.</string>
+    <string name="ao_proof_hint">Ketuk foto untuk memperbesar.</string>
+    <string name="ao_proof_failed">Sebagian bukti gagal dimuat. Periksa internet, lalu buka lagi.</string>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="inv_title">Invoice</string>
+    <string name="inv_subtitle">Kuitansi Transaksi Elektronik</string>
+    <string name="inv_official">OFFICIAL</string>
+    <string name="inv_paid">LUNAS</string>
+    <string name="inv_paid_en">PAID IN FULL</string>
+    <string name="inv_ribbon">INVOICE RESMI PEMBAYARAN</string>
+    <string name="inv_ribbon_tag">Kuitansi Elektronik</string>
+
+    <string name="inv_number">Nomor Invoice</string>
+    <string name="inv_order_code">Kode Pemesanan</string>
+    <string name="inv_time">Waktu Transaksi</string>
+    <string name="inv_channel">Kanal Pembayaran</string>
+    <string name="inv_channel_cash">Tunai saat serah terima</string>
+
+    <string name="inv_billed_to">Data Penyewa (Billed To)</string>
+    <string name="inv_name">Nama Lengkap</string>
+    <string name="inv_phone">Nomor Handphone</string>
+
+    <string name="inv_items">Rincian Pembayaran</string>
+    <string name="inv_items_count">%1$d Item</string>
+    <string name="inv_line_rent">Sewa %1$s</string>
+    <string name="inv_line_rent_sub">%1$d Hari @ %2$s / hari</string>
+    <string name="inv_line_driver">Layanan Driver Profesional</string>
+    <string name="inv_line_driver_sub">%1$d Hari @ %2$s / hari (%3$s)</string>
+    <string name="inv_in_town">Dalam Kota</string>
+    <string name="inv_out_town">Luar Kota</string>
+    <string name="inv_line_out">Biaya Luar Kota</string>
+    <string name="inv_line_out_sub">%1$d%% dari biaya sewa unit</string>
+    <string name="inv_line_delivery">Biaya Pengantaran Unit</string>
+    <string name="inv_line_delivery_sub">Lokasi: %1$s</string>
+    <string name="inv_line_delivery_fixed">Tarif tetap per titik</string>
+    <string name="inv_line_promo">Diskon Promo “%1$s”</string>
+    <string name="inv_line_promo_sub">Potongan kode promo</string>
+
+    <string name="inv_total">TOTAL DIBAYAR</string>
+    <string name="inv_total_verified">Telah diverifikasi admin</string>
+    <string name="inv_total_confirmed">Pembayaran terkonfirmasi</string>
+
+    <string name="inv_auth_text">Pindai QR untuk memeriksa keaslian invoice ini</string>
+    <string name="inv_footer">Dokumen ini dibuat otomatis oleh aplikasi RodaLaju.</string>
+
+    <string name="inv_download">Unduh PDF Invoice</string>
+    <string name="inv_email">Kirim ke Email</string>
+    <string name="inv_saved">Invoice tersimpan di folder Download.</string>
+    <string name="inv_error_pdf">Gagal membuat PDF invoice.</string>
+    <string name="inv_share_title">Bagikan invoice</string>
+    <string name="inv_no_app">Tidak ada aplikasi yang dapat membuka ini.</string>
+    <string name="inv_email_subject">Invoice RodaLaju %1$s</string>
+    <string name="inv_email_body">Terlampir invoice %1$s untuk kode pemesanan %2$s. Terima kasih telah menyewa di RodaLaju.</string>
+    <string name="inv_open">Lihat Invoice</string>
+</resources>

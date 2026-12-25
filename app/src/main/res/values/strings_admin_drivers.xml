@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kelola Driver — admin -->
+<resources>
+    <string name="dr_title">Kelola Driver</string>
+    <string name="dr_badge">Admin</string>
+    <string name="dr_subtitle">RodaLaju Fleet &amp; Operation</string>
+    <string name="dr_banner_tag">Armada Ops</string>
+    <string name="dr_banner_title">Kelola Mitra Driver</string>
+    <string name="dr_banner_sub">Pantau ketersediaan, performa rute, dan kepatuhan berkendara armada RodaLaju.</string>
+    <string name="dr_search_hint">Cari nama driver, plat armada, domisili…</string>
+    <string name="dr_clear_cd">Hapus pencarian</string>
+
+    <string name="dr_chip_all">Semua  %1$d</string>
+    <string name="dr_chip_ready">Siap Bertugas  %1$d</string>
+    <string name="dr_chip_trip">Sedang Bertugas  %1$d</string>
+    <string name="dr_chip_leave">Izin/Cuti  %1$d</string>
+
+    <string name="dr_stat_total">Total Driver</string>
+    <string name="dr_stat_total_value">%1$d Mitra</string>
+    <string name="dr_stat_active">Aktif di Jalan</string>
+    <string name="dr_stat_active_value">%1$d Unit</string>
+    <string name="dr_stat_rating">Rating Rata-rata</string>
+    <string name="dr_stat_rating_none">-</string>
+    <string name="dr_stat_sim">Kepatuhan SIM</string>
+    <string name="dr_stat_sim_value">%1$d%% Valid</string>
+
+    <string name="dr_add">Daftarkan Driver Baru</string>
+    <string name="dr_list_title">Daftar Pengemudi</string>
+    <string name="dr_list_count">Menampilkan %1$d dari %2$d</string>
+
+    <string name="dr_age">%1$d Thn</string>
+    <string name="dr_st_trip">Sedang Bertugas</string>
+    <string name="dr_st_ready">Siap Bertugas</string>
+    <string name="dr_st_leave">Izin / Cuti</string>
+    <string name="dr_current_line">%1$s • %2$s</string>
+    <string name="dr_next_line">Berikutnya: %1$s, %2$s</string>
+    <string name="dr_standby">Status: Standby • Siap Bertugas</string>
+    <string name="dr_leave_line">Tidak menerima penugasan</string>
+
+    <string name="dr_rating_none">Belum ada</string>
+    <string name="dr_trips">%1$d Perjalanan</string>
+    <string name="dr_trips_unknown">Belum ada perjalanan</string>
+    <string name="dr_years">%1$d Tahun</string>
+    <string name="dr_years_unknown">Pengalaman -</string>
+    <string name="dr_until">Selesai %1$s</string>
+    <string name="dr_until_sub">Sewa berjalan</string>
+    <string name="dr_phone_label">No. WhatsApp</string>
+    <string name="dr_city_label">Domisili</string>
+    <string name="dr_legal_label">Legalitas</string>
+    <string name="dr_spec_label">Kualifikasi</string>
+    <string name="dr_legal_sim">SIM %1$s (Exp. %2$d)</string>
+    <string name="dr_legal_sim_expired">SIM %1$s Kedaluwarsa</string>
+    <string name="dr_legal_skck">SKCK Valid</string>
+    <string name="dr_legal_unverified">belum diverifikasi</string>
+    <string name="dr_rate_in">Dalam Kota</string>
+    <string name="dr_rate_out">Luar Kota</string>
+    <string name="dr_per_day">%1$s/hari</string>
+
+    <string name="dr_edit">Edit Profil</string>
+    <string name="dr_schedule">Jadwal &amp; Riwayat</string>
+    <string name="dr_assign">Tugaskan Unit</string>
+    <string name="dr_activate">Aktifkan Kembali</string>
+    <string name="dr_assign_hint">Pilih pesanan yang butuh driver lewat tombol Tugaskan Driver di Kelola Pesanan.</string>
+    <string name="dr_activated">Driver kembali aktif.</string>
+
+    <string name="dr_empty_title">Driver Tidak Ditemukan</string>
+    <string name="dr_empty_sub">Tidak ada data pengemudi yang sesuai dengan kata kunci atau filter status terpilih.</string>
+    <string name="dr_empty_reset">Reset Pencarian</string>
+    <string name="dr_none_yet">Belum ada driver terdaftar. Ketuk Daftarkan Driver Baru.</string>
+    <string name="dr_load_failed">Gagal memuat data driver. Periksa koneksi lalu coba lagi.</string>
+
+    <!-- Jadwal & riwayat -->
+    <string name="dr_hist_title">Jadwal &amp; Riwayat — %1$s</string>
+    <string name="dr_hist_empty">Belum ada penugasan.</string>
+    <string name="dr_hist_line">%1$s • %2$s\n%3$s – %4$s • %5$s</string>
+    <string name="dr_hist_confirmed">Terjadwal</string>
+    <string name="dr_hist_ongoing">Berjalan</string>
+    <string name="dr_hist_penalty">Menunggu denda</string>
+    <string name="dr_hist_done">Selesai</string>
+    <string name="dr_hist_close">Tutup</string>
+
+    <!-- Formulir -->
+    <string name="drf_title_new">Formulir Mitra Baru</string>
+    <string name="drf_title_edit">Edit Profil Driver</string>
+    <string name="drf_sub">Input data verifikasi driver</string>
+    <string name="drf_name">Nama Lengkap Driver</string>
+    <string name="drf_name_hint">Contoh: Budi Santoso</string>
+    <string name="drf_required_ktp">*Sesuai KTP</string>
+    <string name="drf_nik">NIK</string>
+    <string name="drf_nik_hint">16 digit NIK</string>
+    <string name="drf_phone">Nomor WhatsApp</string>
+    <string name="drf_phone_hint">0812xxxxxxx</string>
+    <string name="drf_birth">Tanggal Lahir</string>
+    <string name="drf_birth_hint">Pilih tanggal</string>
+    <string name="drf_exp">Pengalaman (tahun)</string>
+    <string name="drf_sim_type">Golongan SIM</string>
+    <string name="drf_sim_expiry">Masa Berlaku SIM</string>
+    <string name="drf_city">Alamat Domisili Sekarang</string>
+    <string name="drf_city_hint">Contoh: Cilandak, Jakarta Selatan</string>
+    <string name="drf_specialty">Spesialisasi</string>
+    <string name="drf_specialty_hint">Contoh: SUV &amp; MPV Luxury Certified</string>
+    <string name="drf_certs">Sertifikasi Driver</string>
+    <string name="drf_certs_hint">Pisahkan dengan koma: Defensive Driving, VIP Hospitality</string>
+    <string name="drf_sim_ok">SIM sudah diperiksa asli &amp; valid</string>
+    <string name="drf_skck_ok">SKCK valid</string>
+    <string name="drf_status">Status</string>
+    <string name="drf_status_active">Aktif</string>
+    <string name="drf_status_leave">Izin / Cuti</string>
+    <string name="drf_bank">Payroll Otomatis (BCA)</string>
+    <string name="drf_bank_tag">Rekening Utama</string>
+    <string name="drf_bank_hint">No. Rekening BCA</string>
+    <string name="drf_bank_owner">A/N: Sesuai KTP</string>
+    <string name="drf_save">Simpan &amp; Verifikasi Berkas Driver</string>
+    <string name="drf_saving">Memproses Data Driver…</string>
+    <string name="drf_saved_new">Driver baru berhasil terdaftar.</string>
+    <string name="drf_saved_edit">Profil driver diperbarui.</string>
+    <string name="drf_private_note">NIK, nomor WhatsApp, dan rekening hanya terlihat oleh admin.</string>
+    <string name="drf_err_name">Nama wajib diisi.</string>
+    <string name="drf_err_nik">NIK harus 16 digit.</string>
+    <string name="drf_err_phone">Nomor WhatsApp tidak valid (9–15 digit).</string>
+    <string name="drf_err_sim_expired">Masa berlaku SIM sudah lewat.</string>
+    <string name="drf_err_exp">Pengalaman 0–60 tahun.</string>
+    <string name="drf_err_bank">Nomor rekening 6–20 digit.</string>
+    <string name="drf_err_birth">Driver harus berusia minimal 21 tahun.</string>
+</resources>

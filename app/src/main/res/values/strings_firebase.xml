@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_logout">Keluar</string>
+    <string name="profile_docs_title">Dokumen Saya</string>
+    <string name="profile_doc_ktp">e-KTP</string>
+    <string name="profile_doc_sim">SIM A (opsional)</string>
+    <string name="profile_doc_loading">Memuat…</string>
+    <string name="profile_doc_empty">Belum diunggah</string>
+    <string name="profile_doc_error">Gagal memuat foto. Periksa koneksi internet.</string>
+</resources>

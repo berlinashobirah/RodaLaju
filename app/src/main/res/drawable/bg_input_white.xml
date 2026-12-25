@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Input Register: putih + garis tipis; fokus = ring #0B2A4A 2dp -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/surface_container_lowest" />
+            <stroke android:width="2dp" android:color="@color/primary_container" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/surface_container_lowest" />
+            <stroke android:width="1dp" android:color="@color/divider" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</selector>

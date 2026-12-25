@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tm_title">Syarat &amp; Ketentuan</string>
+    <string name="tm_banner_pill">Transparansi Layanan</string>
+    <string name="tm_banner_title">Panduan Hak &amp; Kewajiban</string>
+    <string name="tm_banner_text">Demi kenyamanan, keselamatan, dan kelancaran perjalanan Anda bersama armada RodaLaju Rental.</string>
+
+    <string name="tm_tab_self">Lepas Kunci</string>
+    <string name="tm_tab_driver">Dengan Sopir</string>
+    <string name="tm_notice_title">Paket Dengan Sopir Lebih Fleksibel</string>
+    <string name="tm_notice_text">Untuk paket ini, jaminan dokumen asli tidak diwajibkan. Cukup foto KTP yang sudah Anda unggah di aplikasi.</string>
+
+    <string name="tm_per_day">%1$s / hari</string>
+    <string name="tm_per_hour">%1$s / jam</string>
+    <string name="tm_per_km">%1$s / km dari showroom</string>
+    <string name="tm_per_panel">%1$s / panel</string>
+    <string name="tm_per_strip">%1$s / strip</string>
+
+    <!-- 1. Jaminan -->
+    <string name="tm_s1_title">1. Ketentuan Jaminan</string>
+    <string name="tm_s1_sub_self">Khusus layanan Lepas Kunci</string>
+    <string name="tm_s1_sub_driver">Layanan Dengan Sopir</string>
+    <string name="tm_s1_self_1"><![CDATA[<b>KTP Elektronik asli</b> dan <b>SIM A asli</b> ditahan selama masa sewa, lalu dikembalikan saat mobil kembali dan semua biaya lunas.]]></string>
+    <string name="tm_s1_self_2"><![CDATA[Wajib menunjukkan <b>SIM A aktif</b> atas nama penyewa saat serah terima kendaraan.]]></string>
+    <string name="tm_s1_self_alt"><![CDATA[<b>Alternatif jaminan:</b> sepeda motor + STNK asli dengan nilai sepadan. Untuk pelanggan korporat atau sewa jangka panjang: kartu keluarga + NPWP/ID tambahan.]]></string>
+    <string name="tm_s1_driver_1"><![CDATA[Jaminan dokumen asli <b>tidak wajib</b>; cukup foto KTP yang diunggah di aplikasi.]]></string>
+    <string name="tm_s1_driver_2"><![CDATA[Penyewa yang <b>tidak punya SIM A</b> hanya dapat memilih layanan Dengan Sopir.]]></string>
+    <string name="tm_s1_driver_3">Driver ditugaskan oleh admin RodaLaju. Permintaan ganti driver diajukan lewat aplikasi dan diputuskan admin.</string>
+
+    <!-- 2. Biaya & pembayaran -->
+    <string name="tm_s2_title">2. Biaya &amp; Pembayaran</string>
+    <string name="tm_s2_sub">Tarif tambahan dan batas waktu bayar</string>
+    <string name="tm_s2_driver_in">Sopir dalam kota</string>
+    <string name="tm_s2_driver_out">Sopir luar kota</string>
+    <string name="tm_s2_out_town">Luar kota (Lepas Kunci)</string>
+    <string name="tm_s2_out_town_value">+%1$d persen dari sewa</string>
+    <string name="tm_s2_delivery">Antar ke alamat</string>
+    <string name="tm_s2_duration">Durasi sewa</string>
+    <string name="tm_s2_duration_value">1 sampai %1$d hari</string>
+    <string name="tm_s2_note"><![CDATA[<b>Tidak ada deposit.</b> Pembayaran harus selesai dalam <b>24 jam</b> sejak pesanan dibuat; jika tidak, pesanan kedaluwarsa.]]></string>
+
+    <!-- 3. Keterlambatan -->
+    <string name="tm_s3_title">3. Denda Keterlambatan</string>
+    <string name="tm_s3_sub">Ketepatan pengembalian unit</string>
+    <string name="tm_s3_grace">Masa toleransi</string>
+    <string name="tm_s3_grace_value">%1$d jam</string>
+    <string name="tm_s3_late">Lebih dari masa toleransi</string>
+    <string name="tm_s3_note">Jam keterlambatan dihitung per jam dan dibulatkan ke atas, setelah dikurangi masa toleransi.</string>
+
+    <!-- 4. BBM -->
+    <string name="tm_s4_title">4. Kebijakan Bahan Bakar (BBM)</string>
+    <string name="tm_s4_sub">Level BBM sama saat serah terima</string>
+    <string name="tm_s4_line"><![CDATA[Mobil diserahkan dan dikembalikan dengan <b>level BBM yang sama</b>.]]></string>
+    <string name="tm_s4_short">BBM kurang</string>
+    <string name="tm_s4_short_value">Selisih harga BBM + %1$s</string>
+    <string name="tm_s4_strip">Alternatif per strip indikator</string>
+
+    <!-- 5. Kebersihan -->
+    <string name="tm_s5_title">5. Standar Kebersihan</string>
+    <string name="tm_s5_sub">Kenyamanan kabin untuk penyewa berikutnya</string>
+    <string name="tm_s5_light">Kotor ringan</string>
+    <string name="tm_s5_light_value">Gratis</string>
+    <string name="tm_s5_stain">Noda jok / karpet sulit dibersihkan</string>
+
+    <!-- 6. Kerusakan & kehilangan -->
+    <string name="tm_s6_title">6. Kerusakan &amp; Kehilangan</string>
+    <string name="tm_s6_sub">Biaya yang ditanggung penyewa</string>
+    <string name="tm_s6_scratch">Goresan ringan pada bodi</string>
+    <string name="tm_s6_dent">Penyok atau cat rusak</string>
+    <string name="tm_s6_dent_value">Min. %1$s (sesuai bengkel)</string>
+    <string name="tm_s6_key">Kehilangan kunci / remote</string>
+    <string name="tm_s6_stnk">Kehilangan STNK</string>
+    <string name="tm_s6_plate">Kehilangan plat nomor</string>
+    <string name="tm_s6_line1">Kaca, lampu, atau spion pecah, ban rusak karena kelalaian, dan aksesori yang hilang diganti sesuai harga.</string>
+    <string name="tm_s6_line2"><![CDATA[<b>Tilang / e-tilang, tol, dan parkir</b> ditanggung penyewa.]]></string>
+    <string name="tm_s6_line3">Pada kecelakaan, penyewa menanggung biaya perbaikan di luar cakupan asuransi (own risk).</string>
+
+    <!-- 7. Pembatalan -->
+    <string name="tm_s7_title">7. Pembatalan Sewa</string>
+    <string name="tm_s7_sub">Ketentuan pengembalian dana</string>
+    <string name="tm_s7_over48">Lebih dari 48 jam sebelum ambil</string>
+    <string name="tm_s7_over48_value">100 persen − %1$s</string>
+    <string name="tm_s7_mid">24 sampai 48 jam sebelum ambil</string>
+    <string name="tm_s7_mid_value">50 persen</string>
+    <string name="tm_s7_under24">Kurang dari 24 jam</string>
+    <string name="tm_s7_under24_value">Tidak ada pengembalian</string>
+    <string name="tm_s7_note">Belum dibayar? Pembatalan tidak dikenai biaya.</string>
+
+    <string name="tm_contact_title">Butuh Klarifikasi Tambahan?</string>
+    <string name="tm_contact_text">Tim Customer Care RodaLaju siap membantu Anda.</string>
+    <string name="tm_contact_button">Hubungi via WhatsApp</string>
+    <string name="tm_contact_wa_text">Halo RodaLaju, saya ingin bertanya mengenai syarat dan ketentuan sewa.</string>
+    <string name="tm_wa_error">WhatsApp tidak dapat dibuka.</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tugaskan Driver (admin) -->
+    <string name="asd_title">Tugaskan Driver</string>
+    <string name="asd_status_chip">Pesanan Menunggu Driver</string>
+    <string name="asd_days">%1$d Hari Penuh</string>
+    <string name="asd_customer">Penyewa: %1$s</string>
+    <string name="asd_period_label">Periode Penugasan</string>
+    <string name="asd_pickup_label">Titik Jemput</string>
+    <string name="asd_search_hint">Cari nama driver, domisili, atau keahlian...</string>
+    <string name="asd_chip_available">Tersedia (%1$d)</string>
+    <string name="asd_chip_busy">Sedang Bertugas (%1$d)</string>
+    <string name="asd_chip_off">Izin / Off (%1$d)</string>
+    <string name="asd_list_title">Daftar Pengemudi</string>
+    <string name="asd_sort_label">Urutkan: Rekomendasi Terbaik</string>
+    <string name="asd_empty">Tidak ada driver pada kategori ini.</string>
+    <string name="asd_load_failed">Daftar driver belum termuat. Periksa koneksi lalu coba lagi.</string>
+    <string name="asd_retry">Coba lagi</string>
+
+    <string name="asd_age_city">%1$d Tahun • Domisili %2$s</string>
+    <string name="asd_age">%1$d Tahun</string>
+    <string name="asd_city">Domisili %1$s</string>
+    <string name="asd_pill_available">Tersedia</string>
+    <string name="asd_pill_busy">Ada Jadwal Bentrok</string>
+    <string name="asd_pill_off">Izin / Off</string>
+    <string name="asd_rating">%1$s (%2$d Trip)</string>
+    <string name="asd_rating_only">%1$s</string>
+    <string name="asd_experience">Pengalaman: %1$d Tahun</string>
+    <string name="asd_sim">SIM %1$s terverifikasi</string>
+    <string name="asd_schedule_free_until">Jadwal aman (kosong s/d %1$s)</string>
+    <string name="asd_schedule_free">Jadwal aman pada periode ini</string>
+    <string name="asd_conflict">Masih bertugas di pesanan %1$s hingga %2$s.</string>
+    <string name="asd_off_note">Driver sedang izin / off dan tidak bisa ditugaskan.</string>
+
+    <string name="asd_wa_check">Buka WhatsApp ke driver setelah penugasan disimpan</string>
+    <string name="asd_selected_label">Driver Ditugaskan:</string>
+    <string name="asd_selected_none">Belum dipilih</string>
+    <string name="asd_confirm">Konfirmasi &amp; Kirim Tugas</string>
+    <string name="asd_sending">Menyimpan penugasan...</string>
+    <string name="asd_wa_text">Halo %1$s, Anda ditugaskan untuk pesanan %2$s (%3$s), periode %4$s. Mohon konfirmasi kesediaan Anda. Terima kasih.</string>
+    <string name="asd_wa_no_phone">Nomor WhatsApp driver belum diisi.</string>
+    <string name="asd_not_found">Pesanan tidak ditemukan.</string>
+</resources>

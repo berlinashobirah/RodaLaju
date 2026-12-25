@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom navigation admin. Id item = id tujuan di nav_graph.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/adminDashboardFragment" android:icon="@drawable/ic_grid_view" android:title="@string/nav_admin_dashboard" />
+    <item android:id="@+id/adminCarsFragment" android:icon="@drawable/ic_directions_car" android:title="@string/nav_admin_cars" />
+    <item android:id="@+id/adminOrdersFragment" android:icon="@drawable/ic_receipt_long" android:title="@string/nav_admin_orders" />
+    <item android:id="@+id/adminDriversFragment" android:icon="@drawable/ic_badge" android:title="@string/nav_admin_drivers" />
+    <item android:id="@+id/adminMoreFragment" android:icon="@drawable/ic_group" android:title="@string/nav_admin_users" />
+    <item android:id="@+id/adminReportsFragment" android:icon="@drawable/ic_trending_up" android:title="@string/nav_admin_reports" />
+</menu>

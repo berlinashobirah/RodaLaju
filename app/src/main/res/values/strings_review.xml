@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="rv_title">Beri Ulasan</string>
+    <string name="rv_done_pill">Selesai %1$s</string>
+    <string name="rv_package">Paket Sewa %1$d Hari • %2$s</string>
+    <string name="rv_intro">Bagikan pengalaman perjalanan Anda bersama RodaLaju untuk membantu penyewa lain mendapatkan armada dan layanan terbaik!</string>
+
+    <string name="rv_car_title">Kondisi Armada</string>
+    <string name="rv_car_sub">Kebersihan, kenyamanan &amp; performa unit</string>
+    <string name="rv_car_tags_title">Sorotan Positif Armada</string>
+    <string name="rv_driver_sub">Pengemudi Profesional</string>
+    <string name="rv_driver_sub_rating">Pengemudi Profesional • %1$s (%2$d trip)</string>
+    <string name="rv_driver_tags_title">Kualitas Layanan Driver</string>
+    <string name="rv_score">%1$d / 5</string>
+    <string name="rv_star_cd">Rating %1$d</string>
+
+    <string name="rv_text_label">Ulasan Tertulis</string>
+    <string name="rv_text_hint">Ceritakan detail perjalanan Anda, kepuasan terhadap unit, kenyamanan berkendara, dan ketepatan rute...</string>
+    <string name="rv_counter">%1$d / %2$d</string>
+
+    <string name="rv_photo_title">Foto Perjalanan</string>
+    <string name="rv_photo_sub">Unggah momen armada atau liburan (Maks. %1$d foto)</string>
+    <string name="rv_optional">Opsional</string>
+    <string name="rv_photo_add">+ Tambah Foto</string>
+    <string name="rv_photo_remove">Hapus foto</string>
+    <string name="rv_photo_error">Foto tidak bisa dibaca, pilih foto lain.</string>
+
+    <string name="rv_trust">Ulasan Anda akan tampil untuk penyewa lain. Admin RodaLaju dapat menyembunyikan ulasan yang tidak pantas.</string>
+
+    <string name="rv_submit">Kirim Ulasan Sekarang</string>
+    <string name="rv_sending">Mengirimkan...</string>
+    <string name="rv_sent_button">Berhasil Terkirim</string>
+    <string name="rv_sent_title">Ulasan Terkirim!</string>
+    <string name="rv_sent_sub">Terima kasih atas ulasan berharga Anda.</string>
+
+    <string name="rv_not_completed">Ulasan dapat diberikan setelah pesanan selesai.</string>
+    <string name="rv_already">Anda sudah memberi ulasan untuk pesanan ini. Terima kasih!</string>
+    <string name="rv_link">Beri Ulasan</string>
+</resources>

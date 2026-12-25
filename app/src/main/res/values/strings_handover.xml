@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Serah Terima (Check Out) — admin -->
+<resources>
+    <string name="ho_title">Serah Terima (Check Out)</string>
+    <string name="ho_status">Pra-Inspeksi</string>
+    <string name="ho_plate_fuel">Plat: %1$s • %2$s</string>
+    <string name="ho_plate_unknown">Plat belum diisi</string>
+    <string name="ho_unit_ready">Unit Ready</string>
+    <string name="ho_tenant_label">Penyewa</string>
+    <string name="ho_time_label">Waktu Serah Terima</string>
+    <string name="ho_time_value">%1$s WIB (%2$s)</string>
+    <string name="ho_time_value_sched">%1$s WIB (%2$s) • jadwal ambil %3$s</string>
+    <string name="ho_time_value_driver">%1$s WIB (%2$s) • tiba %3$s, berangkat maks. %4$s</string>
+    <string name="ho_to_driver_label">Sopir Pengantar</string>
+    <string name="ho_to_driver_sub">Antar ke %1$s • penyewa %2$s</string>
+    <string name="ho_time_on_schedule">Sesuai</string>
+    <string name="ho_time_early">Lebih awal</string>
+    <string name="ho_time_late">Terlambat</string>
+    <string name="ho_pickup_pool">Ambil di pool</string>
+    <string name="ho_pickup_deliver">Diantar ke alamat</string>
+
+    <!-- 1. Odometer & BBM -->
+    <string name="ho_s1_title">1. Level BBM</string>
+    <string name="ho_required">Wajib Valid</string>
+    <string name="ho_odo_label">Angka Odometer Awal (KM)</string>
+    <string name="ho_odo_verified">Terverifikasi Foto</string>
+    <string name="ho_odo_hint">Contoh: 14820</string>
+    <string name="ho_km">KM</string>
+    <string name="ho_odo_photo">Foto</string>
+    <string name="ho_odo_rephoto">Foto Ulang</string>
+    <string name="ho_fuel_label">Tingkat BBM Saat Serah</string>
+    <string name="ho_fuel_full">8 / 8 Bar (Full)</string>
+    <string name="ho_fuel_value">%1$d / 8 Bar</string>
+    <string name="ho_fuel_rule">Aturan sewa: kembalikan dengan level BBM yang sama.</string>
+
+    <!-- 2. Kondisi fisik -->
+    <string name="ho_s2_title">2. Kondisi Fisik &amp; Bodi</string>
+    <string name="ho_all_clear">Semua Mulus</string>
+    <string name="ho_notes_count">%1$d Catatan</string>
+    <string name="ho_part_front">Bodi Depan &amp; Bumper</string>
+    <string name="ho_part_front_hint">Grill, lampu utama &amp; kap mesin</string>
+    <string name="ho_part_right">Bodi Kanan</string>
+    <string name="ho_part_right_hint">Pintu, panel &amp; handle sisi kanan</string>
+    <string name="ho_part_left">Bodi Kiri &amp; Pintu Penumpang</string>
+    <string name="ho_part_left_hint">Panel bersih, tidak ada lekukan</string>
+    <string name="ho_part_glass">Kaca Depan, Belakang &amp; Spion</string>
+    <string name="ho_part_glass_hint">Kaca tanpa retak, spion elektrik normal</string>
+    <string name="ho_part_tires">Ban &amp; Velg (4 Roda)</string>
+    <string name="ho_part_tires_hint">Tekanan angin &amp; ketebalan kembang aman</string>
+    <string name="ho_part_interior">Interior &amp; Kebersihan Kabin</string>
+    <string name="ho_part_interior_hint">Bebas asap rokok, jok &amp; karpet bersih</string>
+    <string name="ho_ok_smooth">Mulus</string>
+    <string name="ho_ok_complete">Lengkap</string>
+    <string name="ho_ok_safe">Aman</string>
+    <string name="ho_ok_clean">Bersih</string>
+    <string name="ho_part_has_note">%1$s (Ada Catatan)</string>
+    <string name="ho_note_chip">Catatan</string>
+    <string name="ho_note_photo_none">Belum ada foto kerusakan</string>
+    <string name="ho_note_photo_attached">Foto kerusakan terlampir</string>
+    <string name="ho_note_add_photo">Tambah Foto</string>
+    <string name="ho_note_view">Lihat</string>
+    <string name="ho_tap_hint">Ketuk baris untuk menambah catatan kerusakan.</string>
+    <string name="ho_note_dialog_hint">Contoh: baret halus ±2 cm di pintu belakang</string>
+    <string name="ho_note_save">Simpan Catatan</string>
+    <string name="ho_note_clear">Tandai Mulus</string>
+    <string name="ho_note_empty">Tulis catatannya dulu.</string>
+
+    <!-- 3. Foto -->
+    <string name="ho_s3_title">3. Foto Serah Terima</string>
+    <string name="ho_photos_count">%1$d/4 Sudut Wajib</string>
+    <string name="ho_angle_front">Tampak Depan</string>
+    <string name="ho_angle_right">Tampak Kanan</string>
+    <string name="ho_angle_left">Tampak Kiri</string>
+    <string name="ho_angle_rear">Belakang &amp; Kabin</string>
+    <string name="ho_photo_tap">Ketuk untuk memotret</string>
+
+    <!-- 4. Dokumen & jaminan -->
+    <string name="ho_s4_title">4. Dokumen &amp; Jaminan</string>
+    <string name="ho_docs_count">%1$d/%2$d Checklist</string>
+    <string name="ho_doc_stnk">STNK Asli Mobil di Glove Box</string>
+    <string name="ho_doc_stnk_sub">Plat %1$s</string>
+    <string name="ho_doc_stnk_sub_none">Cocokkan nomor plat dengan STNK</string>
+    <string name="ho_doc_toolkit">Toolkit, Dongkrak &amp; Ban Cadangan</string>
+    <string name="ho_doc_toolkit_sub">Segitiga pengaman &amp; P3K lengkap di bagasi</string>
+    <string name="ho_doc_keys">Kunci &amp; Remote</string>
+    <string name="ho_doc_keys_sub">Baterai remote penuh, alarm merespons normal</string>
+    <string name="ho_doc_guarantee">Jaminan Fisik Diterima</string>
+    <string name="ho_doc_guarantee_ktp">e-KTP asli an. %1$s disimpan di brankas</string>
+    <string name="ho_doc_guarantee_moto">Motor + STNK motor an. %1$s diterima</string>
+    <string name="ho_doc_guarantee_corp">Surat jaminan perusahaan diterima</string>
+    <string name="ho_doc_guarantee_driver">Sopir Ditugaskan Menerima Jaminan</string>
+    <string name="ho_doc_guarantee_driver_sub">Sopir menerima jaminan dari %1$s di lokasi, lalu membawanya ke pool</string>
+
+    <!-- 5. Tanda tangan -->
+    <string name="ho_s5_title">5. Tanda Tangan Digital</string>
+    <string name="ho_sign_legal">Berita Acara</string>
+    <string name="ho_sign_customer">Penyewa</string>
+    <string name="ho_sign_driver">Sopir Pengantar</string>
+    <string name="ho_sign_admin">Petugas Admin</string>
+    <string name="ho_sign_retry">Ulangi</string>
+    <string name="ho_sign_hint">Tanda tangan di sini</string>
+    <string name="ho_sign_recorded">Terekam</string>
+    <string name="ho_admin_suffix">%1$s (Admin)</string>
+    <string name="ho_sign_disclaimer">Dengan menandatangani form ini, para pihak menyatakan kondisi kendaraan telah diperiksa bersama secara saksama sesuai data checklist &amp; foto di atas.</string>
+
+    <!-- Bar bawah -->
+    <string name="ho_share">Bagikan ringkasan BAST</string>
+    <string name="ho_submit">Selesaikan Serah Terima &amp; Mulai Sewa</string>
+    <string name="ho_submit_driver">Serahkan ke Sopir &amp; Berangkat</string>
+    <string name="ho_submitting">Memverifikasi &amp; mengunci data…</string>
+    <string name="ho_confirm_title">Mulai sewa sekarang?</string>
+    <string name="ho_confirm_msg">Data serah terima pesanan %1$s akan dikunci dan status menjadi Sedang Berjalan.</string>
+    <string name="ho_confirm_yes">Ya, Mulai Sewa</string>
+    <string name="ho_confirm_title_driver">Serahkan ke sopir sekarang?</string>
+    <string name="ho_confirm_msg_driver">Unit pesanan %1$s diserahkan ke sopir %2$s dan langsung berangkat ke lokasi penyewa. Data dikunci dan status menjadi Sedang Berjalan.</string>
+    <string name="ho_confirm_yes_driver">Ya, Serahkan</string>
+    <string name="ho_done_driver">Unit diserahkan ke sopir. Sopir menuju lokasi penyewa.</string>
+    <string name="ho_done">Serah terima berhasil. Rental aktif.</string>
+
+    <!-- Validasi -->
+    <string name="ho_need_odo">Isi angka odometer awal.</string>
+    <string name="ho_need_photos">Lengkapi foto 4 sudut kendaraan.</string>
+    <string name="ho_need_docs">Centang semua checklist dokumen &amp; jaminan.</string>
+    <string name="ho_need_sign">Kedua pihak wajib tanda tangan.</string>
+    <string name="ho_need_sign_driver">Admin dan sopir wajib tanda tangan.</string>
+    <string name="ho_not_ready">Pesanan ini tidak bisa diserahterimakan (status bukan Dikonfirmasi).</string>
+    <string name="ho_need_driver">Tugaskan driver terlebih dahulu.</string>
+    <string name="ho_photo_failed">Foto gagal diproses, coba lagi.</string>
+    <string name="ho_camera_missing">Kamera tidak tersedia, pilih dari galeri.</string>
+
+    <!-- Ringkasan untuk dibagikan -->
+    <string name="ho_share_text">BERITA ACARA SERAH TERIMA — RodaLaju\nPesanan: %1$s\nMobil: %2$s\nPenyewa: %3$s\nWaktu: %4$s\nBBM: %5$d/8 bar\nKondisi: %6$s\nFoto: %7$d/4 sudut\nPetugas: %8$s</string>
+</resources>

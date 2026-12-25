@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_check_distance">Cek Jarak &amp; Biaya Antar</string>
+    <string name="form_checking">Memeriksa jarak...</string>
+    <string name="form_distance_hint">Cek jarak dulu untuk mengetahui biaya antar (%1$s per km dari %2$s).</string>
+    <string name="form_distance_ok">Jarak ±%1$s km dari %2$s, ditagih %3$d km → biaya antar %4$s</string>
+    <string name="form_distance_approx"> (perkiraan, rute jalan tidak tersedia)</string>
+    <string name="form_distance_need">Cek jarak pengantaran dulu sebelum lanjut.</string>
+    <string name="form_distance_not_found">Alamat tidak ditemukan. Tulis lebih lengkap (jalan, kelurahan, kota) dan pastikan internet aktif.</string>
+
+    <string name="cost_delivery_km">Biaya Pengantaran (%1$d km × %2$s)</string>
+    <string name="cost_delivery_pending">Biaya Pengantaran (belum dihitung)</string>
+    <string name="cost_pending_value">—</string>
+
+    <string name="pay_cost_title">Rincian Tagihan</string>
+    <string name="success_cost_title">Rincian Biaya</string>
+
+    <string name="cost_out_of_town">Biaya Luar Kota (%1$d%% × sewa unit)</string>
+
+    <string name="form_max_days">Maksimal sewa 30 hari per pemesanan. Tanggal kembali disesuaikan.</string>
+    <string name="form_selfdrive_blocked_toast">Lepas Kunci tidak tersedia, silakan pilih Dengan Sopir.</string>
+    <string name="form_selfdrive_blocked_no_sim">Lepas Kunci tidak tersedia karena SIM A belum diunggah. Pemesanan otomatis Dengan Sopir (biaya sopir ditambahkan). Unggah SIM A di menu Profil untuk membuka Lepas Kunci.</string>
+    <string name="form_selfdrive_blocked_rejected">Lepas Kunci tidak tersedia karena SIM A Anda ditolak admin. Pemesanan otomatis Dengan Sopir. Unggah ulang SIM A yang jelas di menu Profil.</string>
+    <string name="form_selfdrive_blocked_unverified">Lepas Kunci tidak tersedia karena SIM A belum diverifikasi admin. Pemesanan otomatis Dengan Sopir.</string>
+    <string name="form_selfdrive_blocked_expired">Lepas Kunci tidak tersedia karena masa berlaku SIM A (%1$s) habis sebelum tanggal kembali. Pemesanan otomatis Dengan Sopir.</string>
+
+    <string name="guarantee_ktp_alert_title">KTP Akan Ditahan</string>
+    <string name="guarantee_ktp_alert_message">KTP asli dan SIM A asli Anda akan ditahan secara fisik oleh RodaLaju selama masa sewa, dan dikembalikan setelah mobil kembali dan semua biaya lunas.\n\nPastikan Anda membawa dokumen asli saat serah terima unit. Setuju untuk melanjutkan pesanan?</string>
+    <string name="guarantee_ktp_alert_agree">Setuju &amp; Lanjut</string>
+    <string name="guarantee_ktp_alert_cancel">Batal</string>
+</resources>

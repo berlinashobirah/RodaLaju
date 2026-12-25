@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1097674169526",
+    "project_id": "rodalaju-f3a01",
+    "storage_bucket": "rodalaju-f3a01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097674169526:android:a9fbecf2db921b01349a17",
+        "android_client_info": {
+          "package_name": "com.rodalaju.rental"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiN2X-VBdQSg9IeDlfy_nCHqkFjGV7LlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

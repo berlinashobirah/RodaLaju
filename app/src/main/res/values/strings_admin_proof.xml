@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ap_title_payment">Periksa Bukti Pembayaran</string>
+    <string name="ap_title_penalty">Periksa Bukti Pelunasan Denda</string>
+    <string name="ap_loading">Memuat bukti pembayaran…</string>
+    <string name="ap_hint">Ketuk foto untuk memperbesar. Cocokkan nominal dan nama pengirim sebelum memverifikasi.</string>
+    <string name="ap_none">Tidak ada foto bukti pada pesanan ini. Pastikan dana sudah masuk sebelum memverifikasi.</string>
+    <string name="ap_cash">Pembayaran tunai saat serah terima, jadi tidak ada foto bukti.</string>
+    <string name="ap_failed">Gagal memuat bukti. Periksa koneksi, lalu buka lagi.</string>
+    <string name="ap_btn_valid">Valid, Verifikasi</string>
+</resources>

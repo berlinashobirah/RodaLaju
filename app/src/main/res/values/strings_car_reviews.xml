@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Halaman Semua Ulasan mobil -->
+    <string name="cr_title">Ulasan Penyewa</string>
+    <string name="cr_count">%1$d ulasan</string>
+    <string name="cr_empty_title">Belum ada ulasan</string>
+    <string name="cr_empty_desc">Ulasan muncul setelah penyewa menyelesaikan pesanan mobil ini.</string>
+    <string name="cr_retry">Coba lagi</string>
+    <string name="cr_star_label">%1$d</string>
+
+    <!-- Kartu ulasan di Detail Mobil -->
+    <string name="detail_reviews_loading">Memuat ulasan…</string>
+    <string name="detail_reviews_none">Belum ada ulasan untuk mobil ini.</string>
+    <string name="detail_reviews_failed">Ulasan belum bisa dimuat.</string>
+</resources>

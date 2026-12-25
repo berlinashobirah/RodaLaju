@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lokasi file sementara: foto bukti pembayaran / invoice (proofs) dan laporan admin (reports) -->
+<paths>
+    <cache-path name="proofs" path="proofs/" />
+    <cache-path name="reports" path="reports/" />
+</paths>

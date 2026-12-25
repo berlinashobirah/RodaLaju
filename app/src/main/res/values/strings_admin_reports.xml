@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Laporan & Tarif — admin -->
+<resources>
+    <string name="rp_title">Laporan &amp; Tarif</string>
+    <string name="rp_subtitle">RodaLaju Operasional</string>
+    <string name="rp_back_cd">Kembali</string>
+    <string name="rp_tab_report">Laporan Finansial</string>
+    <string name="rp_tab_rates">Tarif &amp; Denda</string>
+
+    <!-- Periode -->
+    <string name="rp_period_title">Periode Pembukuan</string>
+    <string name="rp_period_pick">Pilih periode</string>
+    <string name="rp_p_month">Bulan Berjalan</string>
+    <string name="rp_p_last">Bulan Lalu</string>
+    <string name="rp_p_30">30 Hari Terakhir</string>
+    <string name="rp_p_year">Tahun Ini</string>
+    <string name="rp_p_custom">Pilih tanggal…</string>
+    <string name="rp_p_custom_label">Kustom</string>
+    <string name="rp_range">%1$s - %2$s</string>
+    <string name="rp_range_days">%1$d hari periode</string>
+    <string name="rp_export_csv">Ekspor Excel</string>
+    <string name="rp_export_pdf">Unduh PDF</string>
+    <string name="rp_export_failed">Gagal membuat file laporan</string>
+    <string name="rp_no_app">Tidak ada aplikasi untuk membagikan file</string>
+    <string name="rp_share_title">Bagikan laporan</string>
+    <string name="rp_share_subject">Laporan Keuangan RodaLaju %1$s</string>
+
+    <!-- Ringkasan -->
+    <string name="rp_gross">Total Omzet Kotor</string>
+    <string name="rp_change">%1$s%% vs periode lalu</string>
+    <string name="rp_avg">Rata-rata pendapatan harian %1$s</string>
+    <string name="rp_orders">%1$d pesanan berbayar</string>
+    <string name="rp_rental">Sewa Unit Mobil</string>
+    <string name="rp_share_note">%1$s%% dari omzet</string>
+    <string name="rp_driver">Jasa Driver</string>
+    <string name="rp_driver_note">%1$d trip bertugas</string>
+    <string name="rp_penalty">Denda &amp; Selisih BBM</string>
+    <string name="rp_penalty_note">%1$d pesanan kena biaya</string>
+    <string name="rp_delivery">Biaya Antar Unit</string>
+    <string name="rp_delivery_note">%1$d pesanan diantar</string>
+    <string name="rp_discount_note">Diskon voucher %1$s sudah dikurangi dari omzet.</string>
+    <string name="rp_fleet_title">Armada Terfavorit</string>
+    <string name="rp_fleet_sub">Top 3 Utilisasi</string>
+    <string name="rp_fleet_line">%1$d hari tersewa • %2$d%% utilisasi</string>
+    <string name="rp_fleet_empty">Belum ada pesanan berbayar pada periode ini.</string>
+    <string name="rp_load_failed">Gagal memuat laporan. Periksa koneksi lalu coba lagi.</string>
+
+    <!-- Tarif & denda -->
+    <string name="rp_late_title">Denda Keterlambatan Balik</string>
+    <string name="rp_tolerance">Waktu toleransi (bebas biaya)</string>
+    <string name="rp_unit_hour">jam</string>
+    <string name="rp_late_fee">Denda per jam setelah toleransi</string>
+    <string name="rp_per_hour">/ jam</string>
+    <string name="rp_late_note">Batas pengembalian mengikuti jam ambil pesanan (bawaan 09.00 WIB) pada tanggal kembali.</string>
+    <string name="rp_fuel_title">Penalti BBM Kurang</string>
+    <string name="rp_fuel_fee">Ganti rugi per 1 strip indikator</string>
+    <string name="rp_per_strip">/ strip</string>
+    <string name="rp_deliv_title">Biaya Antar Unit</string>
+    <string name="rp_deliv_fee">Biaya antar per km dari showroom</string>
+    <string name="rp_per_km">/ km</string>
+    <string name="rp_deliv_note">Jarak jalan dihitung dari showroom di kota mobil ke alamat penyewa, dibulatkan ke atas (minimal 1 km).</string>
+    <string name="rp_driver_title">Tarif Layanan Pengemudi</string>
+    <string name="rp_driver_in">Pengemudi dalam kota</string>
+    <string name="rp_driver_out">Pengemudi luar kota</string>
+    <string name="rp_per_day">/ hari</string>
+    <string name="rp_out_fixed_note">Tambahan luar kota untuk Lepas Kunci tetap 35% dari biaya sewa mobil.</string>
+    <string name="rp_rates_note">Perubahan berlaku untuk pesanan baru dan pengembalian berikutnya. Pesanan yang sudah dibuat tidak berubah.</string>
+    <string name="rp_defaults">Kembalikan ke tarif standar</string>
+    <string name="rp_defaults_done">Isian dikembalikan ke tarif standar. Tekan Simpan untuk menerapkan.</string>
+    <string name="rp_save">Simpan Perubahan Tarif &amp; Kebijakan</string>
+    <string name="rp_invalid">Isi semua kolom dengan angka.</string>
+    <string name="rp_confirm_title">Simpan tarif baru?</string>
+    <string name="rp_confirm_msg">Tarif baru langsung dipakai semua penyewa pada pemesanan berikutnya.</string>
+    <string name="rp_confirm_do">Simpan</string>
+    <string name="rp_cancel">Batal</string>
+    <string name="rp_saved">Tarif berhasil diperbarui</string>
+
+    <!-- PDF -->
+    <string name="rp_pdf_title">Laporan Keuangan</string>
+    <string name="rp_pdf_component">Komponen</string>
+    <string name="rp_pdf_discount">Diskon voucher</string>
+    <string name="rp_pdf_prev">Omzet periode sebelumnya</string>
+    <string name="rp_pdf_footer">Dibuat dari data pesanan berbayar RodaLaju</string>
+</resources>

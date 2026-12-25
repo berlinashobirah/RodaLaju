@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margin">16dp</dimen>
+    <dimen name="gutter">16dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">16dp</dimen>
+    <dimen name="space_lg">24dp</dimen>
+    <dimen name="space_xl">32dp</dimen>
+    <dimen name="radius_card">16dp</dimen>
+    <dimen name="radius_inner">12dp</dimen>
+    <dimen name="slide_image_height">208dp</dimen>
+    <dimen name="slider_height">420dp</dimen>
+    <dimen name="dot_active_width">28dp</dimen>
+    <dimen name="dot_inactive_width">8dp</dimen>
+    <dimen name="dot_height">8dp</dimen>
+</resources>

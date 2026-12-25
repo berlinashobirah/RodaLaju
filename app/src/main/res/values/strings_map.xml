@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_title">Lacak mobil</string>
+    <string name="map_hint">Ketuk peta untuk memilih titik antar.</string>
+    <string name="map_minutes">\nPerkiraan waktu antar ±%1$d menit</string>
+    <string name="map_eta">%1$d menit lagi</string>
+    <string name="map_arrived">Mobil sudah sampai di alamat Anda</string>
+    <string name="map_loading">Memuat rute…</string>
+    <string name="map_failed">Rute belum bisa dimuat. Periksa internet lalu buka lagi.</string>
+</resources>

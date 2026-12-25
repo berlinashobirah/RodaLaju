@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pf_title_docs">Dokumen Saya</string>
+
+    <string name="pf_doc_title">Status Verifikasi Dokumen</string>
+    <string name="pf_doc_count">Terunggah %1$d/2</string>
+    <string name="pf_ktp_title">KTP Elektronik Asli</string>
+    <string name="pf_sim_title">SIM A Pengemudi</string>
+
+    <string name="pf_state_valid">Valid</string>
+    <string name="pf_state_waiting">Menunggu</string>
+    <string name="pf_state_missing">Belum Ada</string>
+    <string name="pf_state_rejected">Ditolak</string>
+    <string name="pf_state_expired">Kedaluwarsa</string>
+
+    <string name="pf_ktp_missing">Belum diunggah. Unggah foto KTP asli Anda.</string>
+    <string name="pf_ktp_waiting">Foto KTP tersimpan • Menunggu verifikasi admin</string>
+    <string name="pf_ktp_valid">Foto KTP tersimpan • Terverifikasi admin</string>
+    <string name="pf_ktp_rejected">Ditolak admin. Unggah ulang foto yang jelas.</string>
+    <string name="pf_sim_missing">Belum diunggah. Unggah foto SIM A Anda.</string>
+    <string name="pf_sim_waiting">Foto SIM tersimpan • Menunggu verifikasi admin</string>
+    <string name="pf_sim_valid">Terverifikasi admin</string>
+    <string name="pf_sim_valid_until">Masa berlaku aktif s/d %1$s</string>
+    <string name="pf_sim_rejected">Ditolak admin. Unggah ulang foto yang jelas.</string>
+    <string name="pf_sim_expired">Masa berlaku habis (s/d %1$s)</string>
+
+    <string name="pf_banner_ok">Dokumen Anda siap. Anda dapat memesan unit Lepas Kunci maupun Dengan Sopir.</string>
+    <string name="pf_banner_no_sim">SIM A belum valid, jadi pemesanan otomatis Dengan Sopir. Unggah SIM A yang sah untuk membuka Lepas Kunci.</string>
+
+    <string name="pf_group_account">Pengaturan Akun</string>
+    <string name="pf_edit_profile">Edit Profil</string>
+    <string name="pf_my_docs">Dokumen Saya</string>
+    <string name="pf_my_docs_sub">KTP &amp; SIM</string>
+    <string name="pf_password">Ganti Kata Sandi &amp; Keamanan</string>
+
+    <string name="pf_group_info">Informasi &amp; Ketentuan</string>
+    <string name="pf_terms">Syarat &amp; Ketentuan Sewa</string>
+    <string name="pf_privacy">Kebijakan Privasi</string>
+
+    <string name="pf_group_help">Bantuan &amp; Dukungan</string>
+    <string name="pf_faq">Pusat Bantuan &amp; FAQ</string>
+    <string name="pf_cs">Hubungi CS WhatsApp</string>
+    <string name="pf_cs_sub">Bantuan seputar pesanan dan akun Anda</string>
+    <string name="pf_cs_text">Halo RodaLaju, saya butuh bantuan terkait akun saya.</string>
+    <string name="pf_wa_error">WhatsApp tidak dapat dibuka.</string>
+
+    <string name="pf_logout">Keluar dari Akun</string>
+    <string name="pf_logout_title">Keluar dari Akun?</string>
+    <string name="pf_logout_msg">Apakah Anda yakin ingin keluar dari akun RodaLaju?</string>
+    <string name="pf_logout_confirm">Ya, Keluar</string>
+    <string name="pf_cancel">Batal</string>
+
+    <string name="pf_version">Versi Aplikasi %1$s (Build %2$d)</string>
+    <string name="pf_copyright">© PT Roda Laju Nusantara • Mobilitas Cepat &amp; Aman</string>
+
+    <!-- Edit profil -->
+    <string name="pf_edit_title">Edit Profil</string>
+    <string name="pf_edit_name">Nama lengkap</string>
+    <string name="pf_edit_phone">Nomor HP (10–13 digit)</string>
+    <string name="pf_edit_save">Simpan</string>
+    <string name="pf_edit_name_error">Nama wajib diisi.</string>
+    <string name="pf_edit_phone_error">Nomor HP harus 10 sampai 13 digit.</string>
+    <string name="pf_edit_saved">Profil diperbarui.</string>
+
+    <!-- Kata sandi -->
+    <string name="pf_pw_title">Ganti Kata Sandi</string>
+    <string name="pf_pw_msg">Kami akan mengirim tautan untuk mengatur ulang kata sandi ke %1$s. Lanjutkan?</string>
+    <string name="pf_pw_send">Kirim Tautan</string>
+    <string name="pf_pw_sent">Tautan atur ulang kata sandi dikirim ke %1$s.</string>
+
+    <!-- Konten informasi -->
+    <string name="pf_terms_body">1. Dokumen: penyewa wajib mengunggah KTP dan SIM A. Tanpa SIM A yang sah, pemesanan hanya tersedia Dengan Sopir.\n\n2. Durasi: sewa 1 sampai %1$d hari. Jam ambil dipilih saat memesan (bila mulai hari ini, jamnya harus lebih dari jam sekarang); jam kembali sama dengan jam ambil.\n\n3. Jaminan: pilih KTP + SIM A asli (ditahan fisik selama masa sewa), sepeda motor + STNK asli, atau jaminan perusahaan.\n\n4. Pembayaran: selesaikan dalam 24 jam sejak pesanan dibuat. Lewat dari itu pesanan kedaluwarsa.\n\n5. Biaya: sopir %4$s per hari dalam kota atau %5$s per hari luar kota; tambahan luar kota %6$d persen dari biaya sewa untuk Lepas Kunci; antar ke alamat %7$s per titik. Tidak ada deposit.\n\n6. Pembatalan: lebih dari 48 jam sebelum pengambilan, dana kembali 100 persen dikurangi biaya admin %2$s; 24 sampai 48 jam, 50 persen; kurang dari 24 jam, tidak ada pengembalian.\n\n7. Keterlambatan: toleransi %3$d jam; setelah itu denda %8$s per jam.\n\n8. Driver ditugaskan oleh admin. Permintaan ganti driver diajukan lewat aplikasi dan diputuskan admin.</string>
+
+    <string name="pf_privacy_body">Data yang kami simpan: nama, email, nomor HP, foto KTP dan SIM A, serta data pesanan dan pembayaran Anda.\n\nData dipakai untuk memproses pesanan, memverifikasi dokumen, dan layanan pelanggan.\n\nFoto KTP dan SIM hanya dapat dibaca oleh Anda dan admin RodaLaju. Ulasan yang Anda tulis tampil untuk penyewa lain dengan nama yang disingkat.\n\nNomor HP driver baru ditampilkan setelah pesanan dikonfirmasi.\n\nUntuk pertanyaan tentang data Anda, hubungi CS RodaLaju.</string>
+
+    <string name="pf_faq_body">Bagaimana cara memesan mobil?\nPilih mobil di tab Mobil, atur tanggal dan layanan di form pemesanan, pilih jaminan, lalu bayar dan unggah bukti pembayaran.\n\nMengapa saya tidak bisa memilih Lepas Kunci?\nLepas Kunci butuh SIM A yang sudah diunggah, tidak ditolak admin, dan masih berlaku sampai tanggal kembali. Unggah di menu Dokumen Saya.\n\nBerapa lama verifikasi pembayaran?\nPembayaran diverifikasi admin. Status terbaru terlihat di Detail Pesanan dan menu Notifikasi.\n\nBagaimana membatalkan pesanan?\nBuka Detail Pesanan lalu ketuk Batalkan Pesanan. Estimasi pengembalian dana tampil sebelum Anda mengonfirmasi.\n\nBagaimana mengganti driver?\nBuka Profil Driver dari Detail Pesanan, lalu ketuk Minta Ganti Driver.\n\nBagaimana jika terlambat mengembalikan unit?\nAda toleransi keterlambatan; setelahnya dikenai denda per jam sesuai Syarat dan Ketentuan. Hubungi CS bila ada kendala.</string>
+
+    <!-- Dokumen Saya -->
+    <string name="pf_docs_hint">Unggah ulang foto bila dokumen berganti atau ditolak. Status verifikasi akan diperiksa admin lagi.</string>
+    <string name="pf_docs_empty">Belum ada foto</string>
+    <string name="pf_docs_loading">Memuat foto...</string>
+    <string name="pf_docs_error">Foto tidak bisa dimuat.</string>
+    <string name="pf_docs_gallery">Pilih Foto</string>
+    <string name="pf_docs_camera">Kamera</string>
+    <string name="pf_docs_uploading">Mengunggah...</string>
+    <string name="pf_docs_saved">Foto tersimpan. Menunggu verifikasi admin.</string>
+    <string name="pf_docs_read_error">Foto tidak bisa dibaca, pilih foto lain.</string>
+    <string name="pf_docs_camera_error">Aplikasi kamera tidak tersedia.</string>
+</resources>

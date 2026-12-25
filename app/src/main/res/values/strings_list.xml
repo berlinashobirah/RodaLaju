@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="list_search_hint">Cari tipe, merek, atau model...</string>
+    <string name="list_region">Jabodetabek</string>
+    <string name="list_mode">Lepas Kunci / Driver</string>
+    <string name="sort_popular">Paling Populer</string>
+    <string name="sort_price">Harga Terendah</string>
+    <string name="sort_rating">Rating Tertinggi</string>
+    <string name="sort_year">Tahun Terbaru</string>
+    <string name="chip_all">Semua (%1$d)</string>
+    <string name="chip_available">Tersedia Hari Ini (%1$d)</string>
+    <string name="chip_suv">SUV (%1$d)</string>
+    <string name="chip_mpv">MPV (%1$d)</string>
+    <string name="chip_auto">Matic</string>
+    <string name="chip_manual">Manual</string>
+    <string name="status_available">Tersedia</string>
+    <string name="status_rented">Disewa (%1$s)</string>
+    <string name="list_order_now">Pesan Sekarang</string>
+    <string name="list_view_detail">Lihat Detail</string>
+    <string name="list_empty_title">Armada tidak ditemukan</string>
+    <string name="list_empty_desc">Coba ubah kata kunci atau reset filter.</string>
+    <string name="list_banner_title">Butuh Mobil Mendadak?</string>
+    <string name="list_banner_desc">Tim RodaLaju siap antar unit langsung ke bandara atau stasiun dalam 60 menit.</string>
+    <string name="list_banner_cta">Chat CS</string>
+    <string name="filter_title">Filter Pencarian</string>
+    <string name="filter_reset_all">Reset Semua</string>
+    <string name="filter_price">Rentang Harga Sewa</string>
+    <string name="filter_price_range">Rp 300rb - %1$s</string>
+    <string name="filter_price_min">Rp 300.000</string>
+    <string name="filter_price_max">Rp 2.500.000+</string>
+    <string name="filter_transmission">Transmisi</string>
+    <string name="trans_auto">Otomatis (Matic)</string>
+    <string name="trans_manual">Manual</string>
+    <string name="filter_fuel">Bahan Bakar</string>
+    <string name="fuel_gasoline">Bensin</string>
+    <string name="fuel_diesel">Diesel</string>
+    <string name="fuel_hybrid">Hybrid / EV</string>
+    <string name="filter_seats">Kapasitas Tempat Duduk</string>
+    <string name="seats_45">4-5 Penumpang</string>
+    <string name="seats_7">7 Penumpang</string>
+    <string name="seats_8plus">8+ (Minibus)</string>
+    <string name="filter_apply">Terapkan Filter (%1$d Mobil)</string>
+</resources>

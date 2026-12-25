@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- bg-gradient-to-t from-primary/70 via-transparent to-transparent -->
+    <gradient
+        android:angle="90"
+        android:startColor="@color/gradient_start"
+        android:centerColor="@color/gradient_end"
+        android:endColor="@color/gradient_end" />
+    <corners android:radius="12dp" />
+</shape>

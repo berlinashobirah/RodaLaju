@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Berita Acara pada Detail Pesanan admin (BastSection.kt) -->
+    <string name="bast_ho_title">Berita Acara Serah Terima</string>
+    <string name="bast_ci_title">Berita Acara Pengembalian</string>
+    <string name="bast_failed_title">Berita Acara</string>
+    <string name="bast_failed">Sebagian berita acara gagal dimuat. Periksa internet, lalu buka lagi.</string>
+
+    <string name="bast_handed_to">Diserahkan kepada</string>
+    <string name="bast_to_customer">Penyewa • %1$s</string>
+    <string name="bast_to_driver">Sopir pengantar • %1$s</string>
+    <string name="bast_odometer">Odometer saat serah</string>
+    <string name="bast_km">%1$s km</string>
+    <string name="bast_fuel">BBM</string>
+    <string name="bast_fuel_value">%1$d / %2$d Bar</string>
+    <string name="bast_fuel_change">Awal %1$d / 8 → Akhir %2$d / 8 Bar</string>
+    <string name="bast_fuel_short">kurang %1$d bar</string>
+
+    <string name="bast_condition">Kondisi bodi</string>
+    <string name="bast_cond_ok">Baik</string>
+    <string name="bast_cond_note_empty">Ada catatan kerusakan</string>
+    <string name="bast_docs">Kelengkapan</string>
+    <string name="bast_doc_stnk">STNK asli</string>
+    <string name="bast_doc_toolkit">Toolkit, dongkrak &amp; ban cadangan</string>
+    <string name="bast_doc_keys">Kunci &amp; remote</string>
+    <string name="bast_doc_guarantee">Jaminan fisik diterima</string>
+    <string name="bast_doc_yes">Lengkap</string>
+    <string name="bast_doc_no">Tidak ada</string>
+
+    <string name="bast_photos">Foto</string>
+    <string name="bast_damage_photos">Foto catatan kerusakan</string>
+    <string name="bast_damage_photo">Foto kerusakan</string>
+    <string name="bast_signatures">Tanda tangan</string>
+
+    <string name="bast_km_start">KM awal</string>
+    <string name="bast_km_end">KM akhir</string>
+    <string name="bast_km_used">KM terpakai</string>
+    <string name="bast_punctuality">Ketepatan waktu</string>
+    <string name="bast_on_time">Tepat waktu</string>
+    <string name="bast_late_value">Terlambat %1$d jam %2$d menit</string>
+    <string name="bast_damage">Kerusakan bodi</string>
+    <string name="bast_dmg_none">Tidak ada</string>
+    <string name="bast_dmg_scratch">Baret %1$d panel</string>
+    <string name="bast_dmg_dent">Penyok</string>
+    <string name="bast_note">Catatan</string>
+    <string name="bast_cleanliness">Kebersihan</string>
+    <string name="bast_stain_yes">Interior kotor / bernoda</string>
+    <string name="bast_stain_no">Bersih</string>
+    <string name="bast_missing">Barang hilang</string>
+    <string name="bast_missing_none">Lengkap</string>
+    <string name="bast_item_stnk">STNK</string>
+    <string name="bast_item_keys">Kunci &amp; remote</string>
+    <string name="bast_item_toolkit">Toolkit</string>
+
+    <string name="bast_charges">Rincian biaya tambahan</string>
+    <string name="bast_charges_none">Tidak ada biaya tambahan.</string>
+    <string name="bast_charge_total">Total biaya tambahan</string>
+    <string name="bast_charge_due">Harus dilunasi penyewa</string>
+</resources>

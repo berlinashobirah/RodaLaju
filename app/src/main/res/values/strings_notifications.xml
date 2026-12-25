@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nf_title">Notifikasi</string>
+    <string name="nf_header">Pemberitahuan</string>
+    <string name="nf_new">%1$d Baru</string>
+    <string name="nf_mark_all">Tandai Semua Dibaca</string>
+
+    <string name="nf_chip_all">Semua</string>
+    <string name="nf_chip_transaction">Transaksi</string>
+    <string name="nf_chip_reminder">Pengingat</string>
+    <string name="nf_chip_promo">Promo</string>
+
+    <string name="nf_empty_title">Tidak Ada Notifikasi</string>
+    <string name="nf_empty_text">Belum ada pesan pada kategori ini untuk sementara waktu.</string>
+
+    <string name="nf_time_now">Baru saja</string>
+    <string name="nf_time_minutes">%1$d menit yang lalu</string>
+    <string name="nf_time_hours">%1$d jam yang lalu</string>
+    <string name="nf_time_yesterday">Kemarin</string>
+    <string name="nf_time_days">%1$d hari yang lalu</string>
+    <string name="nf_time_future">Segera</string>
+
+    <string name="nf_code_copied">Kode %1$s disalin</string>
+
+    <!-- Status pesanan -->
+    <string name="nf_wp_title">Selesaikan Pembayaran</string>
+    <string name="nf_wp_body">Pesanan %1$s menunggu pembayaran. Bayar sebelum batas waktu agar pesanan tidak kedaluwarsa.</string>
+    <string name="nf_wp_pill">Belum Dibayar</string>
+    <string name="nf_wv_title">Bukti Pembayaran Diterima</string>
+    <string name="nf_wv_body">Admin sedang memeriksa bukti pembayaran pesanan %1$s.</string>
+    <string name="nf_wv_pill">Menunggu Verifikasi</string>
+    <string name="nf_cf_title">Pembayaran Berhasil Diverifikasi!</string>
+    <string name="nf_cf_body">Pesanan %1$s telah dikonfirmasi.</string>
+    <string name="nf_cf_body_driver">Pesanan %1$s telah dikonfirmasi. Driver %2$s ditugaskan untuk perjalanan Anda.</string>
+    <string name="nf_cf_pill">Dikonfirmasi</string>
+    <string name="nf_on_title">Perjalanan Dimulai</string>
+    <string name="nf_on_body">Unit %2$s untuk pesanan %1$s sudah diserahterimakan. Selamat berkendara!</string>
+    <string name="nf_on_pill">Sedang Berjalan</string>
+    <string name="nf_pd_title">Ada Denda Belum Lunas</string>
+    <string name="nf_pd_body">Pesanan %1$s memiliki denda yang belum dilunasi. Bayar dendanya di menu Pesanan agar bisa memesan lagi.</string>
+    <string name="nf_pd_pill">Denda</string>
+    <string name="nf_cm_title">Pesanan Selesai</string>
+    <string name="nf_cm_body">Terima kasih telah menyewa %2$s. Pesanan %1$s selesai, bagikan pengalaman Anda lewat ulasan.</string>
+    <string name="nf_cm_pill">Selesai</string>
+    <string name="nf_cx_title">Pesanan Dibatalkan</string>
+    <string name="nf_cx_body">Pesanan %1$s telah dibatalkan.</string>
+    <string name="nf_cx_pill">Dibatalkan</string>
+    <string name="nf_rj_title">Pesanan Ditolak</string>
+    <string name="nf_rj_body">Pesanan %1$s tidak dapat diproses. Hubungi CS untuk bantuan.</string>
+    <string name="nf_rj_pill">Ditolak</string>
+    <string name="nf_ex_title">Pesanan Kedaluwarsa</string>
+    <string name="nf_ex_body">Pesanan %1$s kedaluwarsa karena pembayaran tidak diterima dalam 24 jam.</string>
+    <string name="nf_ex_pill">Kedaluwarsa</string>
+
+    <!-- Pengingat pengembalian -->
+    <string name="nf_h1_title">Pengingat Pengembalian Unit (H-1)</string>
+    <string name="nf_h2_title">Pengingat Pengembalian Unit (H-2 Jam)</string>
+    <string name="nf_return_body">Armada %2$s untuk pesanan %1$s dijadwalkan kembali %3$s pukul %4$s WIB. Pastikan unit dalam kondisi baik.</string>
+    <string name="nf_return_pill">Batas kembali %1$s WIB</string>
+    <string name="nf_late_title">Waktu Pengembalian Terlewati</string>
+    <string name="nf_late_body">Pesanan %1$s melewati jadwal kembali. Toleransi %2$d jam, setelah itu dikenai denda %3$s per jam.</string>
+    <string name="nf_late_pill">Denda %1$s/jam</string>
+</resources>

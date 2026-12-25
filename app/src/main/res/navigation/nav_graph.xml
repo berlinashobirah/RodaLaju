@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Peta navigasi seluruh aplikasi (Navigation Component).
+    Buka di Android Studio -> tab "Design" untuk melihatnya sebagai diagram.
+
+    Alur : Splash -> Onboarding -> Login <-> Register -> Upload Dokumen -> Beranda
+    Tab  : Beranda | Mobil | Pesanan (riwayat) | Favorit | Profil  (bottom navigation)
+    Pesan: Beranda/Mobil -> Detail Mobil -> Form Pemesanan -> Jaminan -> Pembayaran -> Pesanan Berhasil -> Beranda
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <!-- ===== Awal & autentikasi ===== -->
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.rodalaju.rental.ui.splash.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splash_to_onboarding"
+            app:destination="@id/onboardingFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splash_to_home"
+            app:destination="@id/nav_home"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboardingFragment"
+        android:name="com.rodalaju.rental.ui.onboarding.OnboardingFragment"
+        android:label="Onboarding"
+        tools:layout="@layout/fragment_onboarding">
+        <action
+            android:id="@+id/action_onboarding_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/onboardingFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.rodalaju.rental.ui.auth.LoginFragment"
+        android:label="Masuk"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/nav_home"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.rodalaju.rental.ui.auth.RegisterFragment"
+        android:label="Daftar"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_register_to_upload"
+            app:destination="@id/uploadDocumentFragment"
+            app:popUpTo="@id/registerFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/uploadDocumentFragment"
+        android:name="com.rodalaju.rental.ui.upload.UploadDocumentFragment"
+        android:label="Unggah Dokumen"
+        tools:layout="@layout/fragment_upload_document">
+        <action
+            android:id="@+id/action_upload_to_home"
+            app:destination="@id/nav_home"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- ===== 5 tab bottom navigation (id sama dengan menu_bottom_nav.xml) ===== -->
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.rodalaju.rental.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_car_detail"
+            app:destination="@id/carDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_cars"
+        android:name="com.rodalaju.rental.ui.carlist.CarListFragment"
+        android:label="@string/nav_cars"
+        tools:layout="@layout/fragment_car_list">
+        <action
+            android:id="@+id/action_car_list_to_car_detail"
+            app:destination="@id/carDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_orders"
+        android:name="com.rodalaju.rental.ui.orders.OrdersFragment"
+        android:label="@string/nav_orders"
+        tools:layout="@layout/fragment_orders">
+        <action
+            android:id="@+id/action_orders_to_detail"
+            app:destination="@id/orderDetailFragment" />
+        <action
+            android:id="@+id/action_orders_to_payment"
+            app:destination="@id/paymentFragment" />
+        <action
+            android:id="@+id/action_orders_to_booking_form"
+            app:destination="@id/bookingFormFragment" />
+        <action
+            android:id="@+id/action_orders_to_review"
+            app:destination="@id/reviewFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_favorites"
+        android:name="com.rodalaju.rental.ui.favorites.FavoritesFragment"
+        android:label="@string/nav_favorites"
+        tools:layout="@layout/fragment_favorites">
+        <action
+            android:id="@+id/action_favorites_to_car_detail"
+            app:destination="@id/carDetailFragment" />
+        <action
+            android:id="@+id/action_favorites_to_booking_form"
+            app:destination="@id/bookingFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.rodalaju.rental.ui.main.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_home"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_profile_to_documents"
+            app:destination="@id/myDocumentsFragment" />
+        <action
+            android:id="@+id/action_profile_to_terms"
+            app:destination="@id/termsFragment" />
+        <action
+            android:id="@+id/action_profile_to_admin"
+            app:destination="@id/adminDashboardFragment" />
+    </fragment>
+
+    <!-- Dashboard Admin: hanya akun dengan role admin (dibuka dari menu Profil) -->
+    <fragment
+        android:id="@+id/adminDashboardFragment"
+        android:name="com.rodalaju.rental.ui.admin.AdminDashboardFragment"
+        android:label="Dashboard Admin"
+        tools:layout="@layout/fragment_admin_dashboard">
+        <action
+            android:id="@+id/action_admin_to_cars"
+            app:destination="@id/adminCarsFragment" />
+        <action
+            android:id="@+id/action_admin_to_reports"
+            app:destination="@id/adminReportsFragment" />
+        <action
+            android:id="@+id/action_admin_to_orders"
+            app:destination="@id/adminOrdersFragment" />
+    </fragment>
+
+    <!-- Laporan & Tarif (admin): dibuka dari kartu pendapatan di Dashboard Admin -->
+    <fragment
+        android:id="@+id/adminReportsFragment"
+        android:name="com.rodalaju.rental.ui.admin.AdminReportsFragment"
+        android:label="Laporan &amp; Tarif"
+        tools:layout="@layout/fragment_admin_reports" />
+
+    <!-- Kelola Mobil: tab Mobil di bottom navigation admin (juga dari kartu "Total Mobil") -->
+    <fragment
+        android:id="@+id/adminCarsFragment"
+        android:name="com.rodalaju.rental.ui.admin.AdminCarsFragment"
+        android:label="Kelola Mobil"
+        tools:layout="@layout/fragment_admin_cars" />
+
+    <!-- Kelola Pesanan: tab Pesanan di bottom navigation admin -->
+    <fragment
+        android:id="@+id/adminOrdersFragment"
+        android:name="com.rodalaju.rental.ui.admin.AdminOrdersFragment"
+        android:label="Kelola Pesanan"
+        tools:layout="@layout/fragment_admin_orders" />
+
+    <!-- Tugaskan Driver: dibuka dari Dashboard / Kelola Pesanan lewat aksi global (argumen bookingId) -->
+    <action
+        android:id="@+id/action_global_assign_driver"
+        app:destination="@id/assignDriverFragment" />
+
+    <fragment
+        android:id="@+id/assignDriverFragment"
+        android:name="com.rodalaju.rental.ui.admin.AssignDriverFragment"
+        android:label="Tugaskan Driver"
+        tools:layout="@layout/fragment_assign_driver">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Serah Terima (Check Out): dibuka dari Dashboard / Kelola Pesanan lewat aksi global (argumen bookingId) -->
+    <action
+        android:id="@+id/action_global_handover"
+        app:destination="@id/handoverFragment" />
+
+    <fragment
+        android:id="@+id/handoverFragment"
+        android:name="com.rodalaju.rental.ui.admin.HandoverFragment"
+        android:label="Serah Terima"
+        tools:layout="@layout/fragment_handover">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Pengembalian (Check In): dibuka dari Dashboard / Kelola Pesanan lewat aksi global (argumen bookingId) -->
+    <action
+        android:id="@+id/action_global_checkin"
+        app:destination="@id/checkInFragment" />
+
+    <fragment
+        android:id="@+id/checkInFragment"
+        android:name="com.rodalaju.rental.ui.admin.CheckInFragment"
+        android:label="Pengembalian"
+        tools:layout="@layout/fragment_checkin">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Kelola Driver (admin): daftar mitra, status, tambah / edit -->
+    <fragment
+        android:id="@+id/adminDriversFragment"
+        android:name="com.rodalaju.rental.ui.admin.AdminDriversFragment"
+        android:label="Kelola Driver"
+        tools:layout="@layout/fragment_admin_drivers" />
+
+    <!-- Kelola Pengguna (admin): tab "Lainnya" di bottom navigation admin; verifikasi KTP/SIM, blokir, tambah akun -->
+    <fragment
+        android:id="@+id/adminMoreFragment"
+        android:name="com.rodalaju.rental.ui.admin.AdminUsersFragment"
+        android:label="Kelola Pengguna"
+        tools:layout="@layout/fragment_admin_users" />
+
+    <!-- 21. Syarat & Ketentuan: dibuka dari menu Profil -->
+    <fragment
+        android:id="@+id/termsFragment"
+        android:name="com.rodalaju.rental.ui.main.TermsFragment"
+        android:label="Syarat &amp; Ketentuan"
+        tools:layout="@layout/fragment_terms" />
+
+    <!-- Dokumen Saya: lihat & unggah ulang foto KTP / SIM dari menu Profil -->
+    <fragment
+        android:id="@+id/myDocumentsFragment"
+        android:name="com.rodalaju.rental.ui.main.MyDocumentsFragment"
+        android:label="Dokumen Saya"
+        tools:layout="@layout/fragment_my_documents" />
+
+    <!-- ===== Detail & pemesanan ===== -->
+
+    <fragment
+        android:id="@+id/carDetailFragment"
+        android:name="com.rodalaju.rental.ui.detail.CarDetailFragment"
+        android:label="Detail Mobil"
+        tools:layout="@layout/fragment_car_detail">
+        <argument
+            android:name="carId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_car_detail_to_booking_form"
+            app:destination="@id/bookingFormFragment" />
+        <action
+            android:id="@+id/action_car_detail_to_reviews"
+            app:destination="@id/carReviewsFragment" />
+    </fragment>
+
+    <!-- Semua ulasan penyewa untuk satu mobil (dibuka dari Detail Mobil) -->
+    <fragment
+        android:id="@+id/carReviewsFragment"
+        android:name="com.rodalaju.rental.ui.detail.CarReviewsFragment"
+        android:label="Ulasan Penyewa"
+        tools:layout="@layout/fragment_car_reviews">
+        <argument
+            android:name="carId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookingFormFragment"
+        android:name="com.rodalaju.rental.ui.booking.BookingFormFragment"
+        android:label="Form Pemesanan"
+        tools:layout="@layout/fragment_booking_form">
+        <argument
+            android:name="carId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_booking_form_to_guarantee"
+            app:destination="@id/guaranteeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/guaranteeFragment"
+        android:name="com.rodalaju.rental.ui.booking.GuaranteeFragment"
+        android:label="Pilih Jaminan"
+        tools:layout="@layout/fragment_guarantee">
+        <!-- Pesanan sudah tersimpan: buang Detail/Form/Jaminan dari back stack, back dari Pembayaran = Beranda -->
+        <action
+            android:id="@+id/action_guarantee_to_payment"
+            app:destination="@id/paymentFragment"
+            app:popUpTo="@id/nav_home"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/paymentFragment"
+        android:name="com.rodalaju.rental.ui.booking.PaymentFragment"
+        android:label="Pembayaran"
+        tools:layout="@layout/fragment_payment">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+        <argument
+            android:name="total"
+            app:argType="long" />
+        <argument
+            android:name="createdAtMillis"
+            app:argType="long" />
+        <!-- Pesanan sudah tersimpan & bukti terkirim: back dari layar sukses = Beranda -->
+        <action
+            android:id="@+id/action_payment_to_success"
+            app:destination="@id/orderSuccessFragment"
+            app:popUpTo="@id/nav_home"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- 14. Detail Pesanan: dibuka dari Riwayat Pesanan, data langsung dari Firestore -->
+    <fragment
+        android:id="@+id/orderDetailFragment"
+        android:name="com.rodalaju.rental.ui.booking.OrderDetailFragment"
+        android:label="Detail Pesanan"
+        tools:layout="@layout/fragment_order_detail">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_detail_to_payment"
+            app:destination="@id/paymentFragment" />
+        <action
+            android:id="@+id/action_detail_to_booking_form"
+            app:destination="@id/bookingFormFragment" />
+        <action
+            android:id="@+id/action_detail_to_driver"
+            app:destination="@id/driverProfileFragment" />
+        <action
+            android:id="@+id/action_detail_to_invoice"
+            app:destination="@id/invoiceFragment" />
+        <action
+            android:id="@+id/action_detail_to_review"
+            app:destination="@id/reviewFragment" />
+    </fragment>
+
+    <!-- 17. Beri Ulasan: hanya untuk pesanan selesai, satu kali per pesanan -->
+    <fragment
+        android:id="@+id/reviewFragment"
+        android:name="com.rodalaju.rental.ui.booking.ReviewFragment"
+        android:label="Beri Ulasan"
+        tools:layout="@layout/fragment_review">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- 16. Invoice: dibuka dari Detail Pesanan setelah pembayaran terkonfirmasi -->
+    <fragment
+        android:id="@+id/invoiceFragment"
+        android:name="com.rodalaju.rental.ui.booking.InvoiceFragment"
+        android:label="Invoice"
+        tools:layout="@layout/fragment_invoice">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- 15. Profil Driver: dibuka dari kartu driver di Detail Pesanan -->
+    <fragment
+        android:id="@+id/driverProfileFragment"
+        android:name="com.rodalaju.rental.ui.booking.DriverProfileFragment"
+        android:label="Profil Driver"
+        tools:layout="@layout/fragment_driver_profile">
+        <argument
+            android:name="bookingId"
+            app:argType="string" />
+        <argument
+            android:name="driverId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/orderSuccessFragment"
+        android:name="com.rodalaju.rental.ui.booking.OrderSuccessFragment"
+        android:label="Pesanan Berhasil"
+        tools:layout="@layout/fragment_order_success" />
+
+    <!-- Pelunasan denda & detail pesanan: dibuka dari dialog "Pemesanan Dikunci Sementara" di layar mana pun -->
+    <action
+        android:id="@+id/action_global_penalty_payment"
+        app:destination="@id/paymentFragment" />
+    <action
+        android:id="@+id/action_global_order_detail"
+        app:destination="@id/orderDetailFragment" />
+
+    <!-- 19. Notifikasi: dapat dibuka dari mana saja lewat aksi global -->
+    <action
+        android:id="@+id/action_global_notifications"
+        app:destination="@id/notificationsFragment" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.rodalaju.rental.ui.notifications.NotificationsFragment"
+        android:label="Notifikasi"
+        tools:layout="@layout/fragment_notifications">
+        <action
+            android:id="@+id/action_notifications_to_detail"
+            app:destination="@id/orderDetailFragment" />
+    </fragment>
+</navigation>
